@@ -49,6 +49,6 @@
 | **4.2.** | **Abdullah Yıldız, Yusuf Mert Bila, Mahmut Uzunpostalcı** |Communication page| 14.02.2019 |
 | **4.3.** | **Meltem Suiçmez, Abdullah Enes Öncü, Furkan Kadıoğlu** | Label Formatting | 17.02.2019 |
 | **4.4.** | **Hasan Öztürk** | Readme editing| 14.02.2019 |
-| **4.4.** | **Ali Meriç Deşer, Veli Can Ünal** | Issue Assignment| 14.02.2019 |
-| **4.5.** | **Selamettin Dirik** | Research Issue| 14.02.2019 |
-| **4.5.** | **Everyone** | Research about GitHub Repos| 17.02.2019 |
+| **4.5.** | **Ali Meriç Deşer, Veli Can Ünal** | Issue Assignment| 14.02.2019 |
+| **4.6.** | **Selamettin Dirik** | Research Issue| 14.02.2019 |
+| **4.7.** | **Everyone** | Research about GitHub Repos| 17.02.2019 |
