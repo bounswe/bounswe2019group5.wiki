@@ -54,3 +54,6 @@
 | **4.7.** | **Everyone** | Research about GitHub Repos will be completed| 17.02.2019 - 23.59|
 | **4.8.** | **Furkan Kadıoğlu** |Research Page will be created and arranged after research| 18.02.2019 - 23.59|
 | **4.9.** | **Everyone** |Orientation Pages will be created| 17.02.2019 - 23.59|
+
+
+written by [Furkan Kadıoğlu](https://github.com/furkan-kadioglu)
