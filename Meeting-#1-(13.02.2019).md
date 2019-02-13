@@ -52,3 +52,4 @@
 | **4.5.** | **Ali Meriç Deşer, Veli Can Ünal** | Issue Assignment| 14.02.2019 |
 | **4.6.** | **Selamettin Dirik** | Research Issue Creation| 14.02.2019 |
 | **4.7.** | **Everyone** | Research about GitHub Repos| 17.02.2019 |
+| **4.8.** | **Furkan Kadıoğlu** |Research Page Creation| 14.02.2019 |
