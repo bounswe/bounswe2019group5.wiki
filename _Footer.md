@@ -1,1 +1,1 @@
-written by [Furkan Kadıoğlu ](https://github.com/furkan-kadioglu)
+This project is operated in the context of [Cmpe 352 Fundamentals of Software Engineering](https://www.cmpe.boun.edu.tr/courses/cmpe352)
