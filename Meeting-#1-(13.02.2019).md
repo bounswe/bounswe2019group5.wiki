@@ -45,12 +45,12 @@
 
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
-| **4.1.** | **Everyone** | Weekly face-to-face meetings on Monday 18:00 | - |
-| **4.2.** | **Abdullah Yıldız, Yusuf Mert Bila, Mahmut Uzunpostalcı** |Communication page| 14.02.2019 |
-| **4.3.** | **Meltem Suiçmez, Abdullah Enes Öncü, Furkan Kadıoğlu** | Label Formatting | 17.02.2019 |
-| **4.4.** | **Hasan Öztürk** | Readme editing| 14.02.2019 |
-| **4.5.** | **Ali Meriç Deşer, Veli Can Ünal** | Issue Assignment| 14.02.2019 |
-| **4.6.** | **Selamettin Dirik** | Research Issue Creation| 14.02.2019 |
-| **4.7.** | **Everyone** | Research about GitHub Repos| 17.02.2019 |
-| **4.8.** | **Furkan Kadıoğlu** |Research Page Creation| 14.02.2019 |
-| **4.9.** | **Everyone** | Orientation Page| 17.02.2019 |
+| **4.1.** | **Everyone** |Weekly face-to-face meetings was arranged on Monday 18:00| - |
+| **4.2.** | **Abdullah Yıldız, Yusuf Mert Bila, Mahmut Uzunpostalcı** |Communication page will be prepared| 14.02.2019 - 23.59|
+| **4.3.** | **Meltem Suiçmez, Abdullah Enes Öncü, Furkan Kadıoğlu** | Labels will be customized | 17.02.2019 - 23.59|
+| **4.4.** | **Hasan Öztürk** | README will be created which contains team members| 14.02.2019 - 23.59|
+| **4.5.** | **Ali Meriç Deşer, Veli Can Ünal** |Issues will be created to save actions| 14.02.2019 - 23.59|
+| **4.6.** | **Selamettin Dirik** |Research assignment will be done by creating issues| 14.02.2019 - 23.59|
+| **4.7.** | **Everyone** | Research about GitHub Repos will be completed| 17.02.2019 - 23.59|
+| **4.8.** | **Furkan Kadıoğlu** |Research Page will be created and arranged after research| 18.02.2019 - 23.59|
+| **4.9.** | **Everyone** |Orientation Pages will be created| 17.02.2019 - 23.59|
