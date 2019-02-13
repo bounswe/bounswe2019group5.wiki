@@ -30,6 +30,15 @@
 
 
 ## 3. Discussion
+* **3.1** General discussion meeting time was decided to Wednesday 18.00 at Cmpe classrooms.
+* **3.2** Use of wiki was discussed.
+* **3.3** Communication channels were discussed. Abdullah Yıldız, Yusuf Mert Bila and Mahmut Uzunpostalcı will create corresponding wiki page.
+* **3.4** Research about labels format was assigned to Meltem Suiçmez, Abdullah Enes Öncü and Furkan Kadıoğlu.
+* **3.5** How readme should be was discussed. Hasan Öztürk will create corresponding wiki pages.
+* **3.6** Creations of issues was assigned to Ali Meriç Deşer and Veli Can Ünal.
+* **3.7** Creation of issue of research was assigned to Selamettin Dirik.
+
+
 
 
 ## 4. Actions
@@ -37,3 +46,9 @@
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
 | **4.1.** | **Everyone** | Weekly face-to-face meetings on Monday 18:00 | - |
+| **4.2.** | **Abdullah Yıldız, Yusuf Mert Bila, Mahmut Uzunpostalcı** |Communication page| - |
+| **4.3.** | **Meltem Suiçmez, Abdullah Enes Öncü, Furkan Kadıoğlu** | Label Formatting | - |
+| **4.4.** | **Hasan Öztürk** | Readme editing| - |
+| **4.4.** | **Ali Meriç Deşer, Veli Can Ünal** | Issue Assigment| - |
+| **4.5.** | **Selamettin Dirik** | Research Issue| - |
+| **4.5.** | **Everyone** | Research about GitHub Repos| - |
