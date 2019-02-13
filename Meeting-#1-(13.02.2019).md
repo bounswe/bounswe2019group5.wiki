@@ -1,6 +1,6 @@
 ## 1. Details
 
-* Location: 
+* Location: Cmpe Student Lounge 
 * Date: 13 February 2019
 * Time: 18:00 - 19.15
 
