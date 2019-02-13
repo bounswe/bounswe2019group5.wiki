@@ -2,7 +2,7 @@
 
 * Location: 
 * Date: 13 February 2019
-* Time: 18:00 - 
+* Time: 18:00 - 19.15
 
 ### Attendees
 
@@ -46,9 +46,9 @@
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
 | **4.1.** | **Everyone** | Weekly face-to-face meetings on Monday 18:00 | - |
-| **4.2.** | **Abdullah Yıldız, Yusuf Mert Bila, Mahmut Uzunpostalcı** |Communication page| - |
-| **4.3.** | **Meltem Suiçmez, Abdullah Enes Öncü, Furkan Kadıoğlu** | Label Formatting | - |
-| **4.4.** | **Hasan Öztürk** | Readme editing| - |
-| **4.4.** | **Ali Meriç Deşer, Veli Can Ünal** | Issue Assigment| - |
-| **4.5.** | **Selamettin Dirik** | Research Issue| - |
-| **4.5.** | **Everyone** | Research about GitHub Repos| - |
+| **4.2.** | **Abdullah Yıldız, Yusuf Mert Bila, Mahmut Uzunpostalcı** |Communication page| 14.02.2019 |
+| **4.3.** | **Meltem Suiçmez, Abdullah Enes Öncü, Furkan Kadıoğlu** | Label Formatting | 17.02.2019 |
+| **4.4.** | **Hasan Öztürk** | Readme editing| 14.02.2019 |
+| **4.4.** | **Ali Meriç Deşer, Veli Can Ünal** | Issue Assignment| 14.02.2019 |
+| **4.5.** | **Selamettin Dirik** | Research Issue| 14.02.2019 |
+| **4.5.** | **Everyone** | Research about GitHub Repos| 17.02.2019 |
