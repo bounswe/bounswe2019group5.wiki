@@ -1,5 +1,6 @@
 ## Ali Meriç Deşer
 ## Yusuf Mert Bila
+[Tesseract-Ocr](https://github.com/tesseract-ocr/tesseract) is a good example for how the repository of a well documented open source project should look like. Its README file has everything you want to learn about the project at first sight. On top of the overview and the history of project, links for installing and running the project are also given. Most importantly the wiki page is very extensive and covers a lot of stuff. Installing, running, modifying, configuring the project are explained throughly. There is also a link to an example app using tesseract provided.
 ## Furkan Kadıoğlu
 [How we organize GitHub issues: A simple style guide for tagging](https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/) is useful in order to customize labels in this project for beginners of GitHub enthusiast. 
 <br><br>[RaspberryPi/linux](https://github.com/raspberrypi/linux) is nice example to label sets which have limited number of labels. In this case, there is tradeoff between complexity and label expressivity.
