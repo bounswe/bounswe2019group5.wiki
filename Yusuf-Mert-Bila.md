@@ -5,7 +5,8 @@
 * Cloud systems, Algorithms, Mobile Applications
 
 ### Languages & Technologies
-* Swift, Java, C, Python 
+* Swift, Java, C, Python
+* AWS, CocoaPods 
 
 #### Contact
 - [GitHub](https://github.com/ymBila)
