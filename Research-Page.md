@@ -1,8 +1,11 @@
 ## Ali Meriç Deşer
 ## Yusuf Mert Bila
 ## Furkan Kadıoğlu
-<br>[RaspberryPi/linux](https://github.com/raspberrypi/linux) is nice example to label sets which have limited number of labels. In this case, there is tradeoff between complexity and label expressivity.
-<br>[How we organize GitHub issues: A simple style guide for tagging](https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/) is useful in order to customize labels in this project for beginners of GitHub enthusiast. 
+[How we organize GitHub issues: A simple style guide for tagging](https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/) is useful in order to customize labels in this project for beginners of GitHub enthusiast. 
+<br><br>[RaspberryPi/linux](https://github.com/raspberrypi/linux) is nice example to label sets which have limited number of labels. In this case, there is tradeoff between complexity and label expressivity.
+<br><br>[Relequestual Sensible Github Labels](https://github.com/Relequestual/sensible-github-labels) provides us to create labels automatically by using [git-label](https://github.com/jasonbellamy/git-label). These labels inspired from [Sane GitHub Labels](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63)
+<br><br>[git-label](https://github.com/jasonbellamy/git-label) provides us to simplify and automatize creation of labels.
+
 ## Veli Can Ünal
 ## Mahmut Uzunpostalcı
 ## Hasan Öztürk
