@@ -10,14 +10,14 @@
 
 ## Veli Can Ünal
 - If you interested in cryptocurrency, you should take a look.
-https://github.com/DeviaVir/zenbot
+<br><br>[git-label](https://github.com/DeviaVir/zenbot)
 
 - I like poetry and found this repo very interesting.It is a thesis project from Bilgi Uni. 
-https://github.com/utkusen/romtu
-https://utkusen.com/blog/turing-benzeri-bir-testi-gecen-ilk-makina-sairimiz-romtu.html
+<br><br>[git-label](https://github.com/utkusen/romtu)
+<br><br>[git-label](https://utkusen.com/blog/turing-benzeri-bir-testi-gecen-ilk-makina-sairimiz-romtu.html)
 
 - Some brilliant guys created a program that you can commit your life events
-https://github.com/ByronHsu/life-commit
+<br><br>[git-label](https://github.com/ByronHsu/life-commit)
 
 ## Mahmut Uzunpostalcı
 ## Hasan Öztürk
