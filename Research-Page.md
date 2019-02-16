@@ -25,7 +25,7 @@ For example; instead of our URL _https://github.com/bounswe/bounswe2019group5_
 ## Mahmut Uzunpostalcı
 ## Hasan Öztürk
 ## Abdullah Yıldız
-- GitHub's own guides are very useful for learning about [Git](https://guides.github.com/) . Site has several 10-minute-read articles on the most used Git Features( branching,Markdown..) Articles are downloadable as pdf format for later readings. There is also a [Youtube](https://www.youtube.com/githubguides) link in the page for video guides.
+- GitHub's own guides are very useful for learning about [Git](https://guides.github.com/) . Site has several 10-minute-read articles on the most used Git Features( branching,Markdown..) Articles are downloadable in pdf format for later readings. There is also a [Youtube](https://www.youtube.com/githubguides) link in the page for video guides.
 <br><br> 
 ## Selamettin Dirik
 ## Meltem Suiçmez
