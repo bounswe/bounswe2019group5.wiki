@@ -55,5 +55,6 @@
 | **4.8.** | **Furkan Kadıoğlu** |Research Page will be created and arranged after research| 18.02.2019 - 23.59|
 | **4.9.** | **Everyone** |Orientation Pages will be created| 17.02.2019 - 23.59|
 
+![people](https://cdn3.imggmi.com/uploads/2019/2/16/8ebfe29dc206a53393afc4ac3b427c65-full.jpg)
 
 written by [Furkan Kadıoğlu](https://github.com/furkan-kadioglu)
