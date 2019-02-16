@@ -1,6 +1,7 @@
 ## Ali Meriç Deşer
-**[Git History](https://github.com/pomber/git-history)** is a repository which is very useful for browsing the history of any GitHub file. Actually also works in a very simple way, Replace github.com with github.githistory.xyz in any file url like for example instead of our URL https://github.com/bounswe/bounswe2019group5 
- trying https://github.githistory.xyz/bounswe/bounswe2019group5 shows the history of the repository. The GIF they have attached to the README file is also explanatory.
+## **[Git History](https://github.com/pomber/git-history)** is a repository which is very useful for browsing the history of any GitHub file. Actually also works in a very simple way, Replace github.com with github.githistory.xyz in any file url.
+For example; instead of our URL _https://github.com/bounswe/bounswe2019group5_ 
+ trying _https://github.githistory.xyz/bounswe/bounswe2019group5_ shows the history of the repository. The GIF they have attached to the README file is also explanatory.
 ## Yusuf Mert Bila 
 [Tesseract-Ocr](https://github.com/tesseract-ocr/tesseract) is a good example for how the repository of a well documented open source project should look like. Its README file has everything you want to learn about the project at first sight. On top of the overview and the history of project, links for installing and running the project are also given. Most importantly the wiki page is very extensive and covers a lot of stuff. Installing, running, modifying, configuring the project are explained throughly. There is also a link to an example app using tesseract provided.
 ## Furkan Kadıoğlu
