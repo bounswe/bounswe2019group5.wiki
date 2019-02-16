@@ -55,6 +55,7 @@
 | **4.8.** | **Furkan Kadıoğlu** |Research Page will be created and arranged after research| 18.02.2019 - 23.59|
 | **4.9.** | **Everyone** |Orientation Pages will be created| 17.02.2019 - 23.59|
 
-![people](https://cdn3.imggmi.com/uploads/2019/2/16/8ebfe29dc206a53393afc4ac3b427c65-full.jpg)
+
+![people](https://lh3.googleusercontent.com/q1jx626fYtlYGQEinu1AZDbBrrhcdsdH9hFkUfLDteeE99sm4lwiVxfubVCGW0FDBHZgEJCRuyTbnTjeOEOxF8yALgi9cD3oQXU0vYINSAuz_moSM6xT0KW6BwwSVAAWZL99VsACQmodZKRLOX2aTFlCJSNVd8YnA5txZwVQBxSttib-vVpzrzBil6Rh7_3bhNWkXoPQ_wSZAhrWzEQFYwaqwbQ3PrX0xqcJ87HqwLQ9d8xIgq88Dp1WKFZ-EH-46kGjg7OBmzt7CTOKLblbp_xPssg9ZEAWTnWJzrNTh60WuoQD-1iyx3y7SVpohUR_iG9hQNF_teXmgHV2sQI4s2pniFDTOLJ-UKLplvPgPO4V9sdllqmHD3EmPy4ABtevyFZyacTiRqVZrUEyRw8F6UvPejDRr8sCfi9LsOcExDvMVS2U5BDtn296-2G9uuUP9fl7TUPH2lwLG_GeAS3o2ZTXT2Lu3yojE51mVJ9e-yUV6xxFQbcFTaCRYXukOo2LADQmoFkDneyvCyMuhELJb6eiXjGhFIqg67fH7Qf0M83SBNt6KxBKJlwWlEcupEIIIaDcSDOME6hs5HFJ5trGr_EmXpaoZm1wx4_hoNbtiIpDaRC5XU_fpTOUNJbrAOp-e1vXzYh3L4nPcSNHJ72Rw49B_alyz3U=w834-h625-no)
 
 written by [Furkan Kadıoğlu](https://github.com/furkan-kadioglu)
