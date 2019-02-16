@@ -27,3 +27,4 @@
 ## Meltem Suiçmez
 ## Abdullah Enes Öncü
 - [React-Native](https://github.com/facebook/react-native) is a good example to understand how GitHub helps to big projects. It has about 1900 contributors, they have worked synchronously and a good cross platform application has emerged. People even now work on it to develop it. If you want to create cross platform app, you should think of React-Native.
+- [Atom](https://github.com/atom/atom) is a good Text Editor for programmers. It is deeply customizable and it meets most of your needs.
