@@ -25,10 +25,9 @@ For example; instead of our URL _https://github.com/bounswe/bounswe2019group5_
 ## Mahmut Uzunpostalcı
 ## Hasan Öztürk
 ## Abdullah Yıldız
-- GitHub's own guides are very useful for learning about [Git](https://guides.github.com/). Site has several 10-minute-read articles on the most used Git Features(branching,markdown..) Articles are downloadable as pdf format for later readings. There is also a [Youtube](https://www.youtube.com/githubguides) link in the page for video guides.
- 
+- GitHub's own guides are very useful for learning about [Git](https://guides.github.com/) . Site has several 10-minute-read articles on the most used Git Features( branching,Markdown..) Articles are downloadable as pdf format for later readings. There is also a [Youtube](https://www.youtube.com/githubguides) link in the page for video guides.
+<br><br> 
 ## Selamettin Dirik
-
 ## Meltem Suiçmez
 ## Abdullah Enes Öncü
 - [React-Native](https://github.com/facebook/react-native) is a good example to understand how GitHub helps to big projects. It has about 1900 contributors, they have worked synchronously and a good cross platform application has emerged. People even now work on it to develop it. If you want to create cross platform app, you should think of React-Native.
