@@ -1,5 +1,5 @@
 ## Ali Meriç Deşer
-## **[Git History](https://github.com/pomber/git-history)** is a repository which is very useful for browsing the history of any GitHub file. Actually also works in a very simple way, Replace github.com with github.githistory.xyz in any file url.
+****[Git History](https://github.com/pomber/git-history)**** is a repository which is very useful for browsing the history of any GitHub file. Actually also works in a very simple way, Replace github.com with github.githistory.xyz in any file url.
 For example; instead of our URL _https://github.com/bounswe/bounswe2019group5_ 
  trying _https://github.githistory.xyz/bounswe/bounswe2019group5_ shows the history of the repository. The GIF they have attached to the README file is also explanatory.
 ## Yusuf Mert Bila 
