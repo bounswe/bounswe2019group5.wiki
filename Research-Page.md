@@ -24,6 +24,7 @@ For example; instead of our URL _https://github.com/bounswe/bounswe2019group5_
 
 ## Mahmut Uzunpostalcı
 - [NLP-progress](https://github.com/sebastianruder/NLP-progress) is a repository to track progress in Natural Language Processing, including datasets and the current state-of-the-art for the most common NLP tasks. I have used this repository in my internship and loved it. It provides very useful information about any NLP tasks that you can think of. It also provides labeled datasets of treasure worth in NLP.
+
 - [zemberek-nlp](https://github.com/ahmetaa/zemberek-nlp) is a repository that provides NLP tools for Turkish. This repository covers wide area of NLP in Turkish, from [morphological analysis](https://github.com/ahmetaa/zemberek-nlp/tree/master/morphology) to [text classification](https://github.com/ahmetaa/zemberek-nlp/tree/master/classification). I have also used these tools in my internship period and I have solved all my errors in issues page as they are very helpful to those who have errors while using tools.
 ## Hasan Öztürk
 ## Abdullah Yıldız
