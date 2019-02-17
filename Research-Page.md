@@ -31,6 +31,8 @@ For example; instead of our URL _https://github.com/bounswe/bounswe2019group5_
 This repo is basically a collection of articles, videos, guides on the fundamentals of being a full-stack developer. To give an example, repo has nice-looking table of contests where you can only click on links to learn about [Debugging](https://github.com/charlax/professional-programming#debugging), [Programming Languages](https://github.com/charlax/professional-programming#programming-languages) or [Version Control](https://github.com/charlax/professional-programming#version-control-git), etc.
 
 ## Selamettin Dirik
+****[Leon](https://github.com/leon-ai/leon)****  is an amazing open-source personal assistant who can live on your server. He does stuff when you ask for it. You can talk to him and he can talk to you. You can also text him and he can also text you. If you want to, Leon can communicate with you by being offline to protect your privacy.
+
 ## Meltem Suiçmez
 ## Abdullah Enes Öncü
 - [React-Native](https://github.com/facebook/react-native) is a good example to understand how GitHub helps to big projects. It has about 1900 contributors, they have worked synchronously and a good cross platform application has emerged. People even now work on it to develop it. If you want to create cross platform app, you should think of React-Native.
