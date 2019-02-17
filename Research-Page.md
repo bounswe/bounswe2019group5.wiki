@@ -34,6 +34,7 @@ This repo is basically a collection of articles, videos, guides on the fundament
 ****[Leon](https://github.com/leon-ai/leon)****  is an amazing open-source personal assistant who can live on your server. He does stuff when you ask for it. You can talk to him and he can talk to you. You can also text him and he can also text you. If you want to, Leon can communicate with you by being offline to protect your privacy.
 
 ## Meltem Suiçmez
+GitHub offers a lot of tools for managing projects, such as issues, labels, milestones and projects. One can add to-do-list buttons to issues to keep track of the progress of that issue. Labels help categorize the issue to inform about its priority and type of the problem. Finding related issues can be easier when searching for specific labels. Milestones are useful when there are more than 1 major project is going on and we want to assign issues to related ones. Also GitHub shows milestones progresses so they are easier to track. Projects allows us to visualize our tracking and to-dos in related topics. It can help to see the bigger picture with the details. 
 ## Abdullah Enes Öncü
 - [React-Native](https://github.com/facebook/react-native) is a good example to understand how GitHub helps to big projects. It has about 1900 contributors, they have worked synchronously and a good cross platform application has emerged. People even now work on it to develop it. If you want to create cross platform app, you should think of React-Native.
 <br><br>
