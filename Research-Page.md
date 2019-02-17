@@ -27,6 +27,8 @@ For example; instead of our URL _https://github.com/bounswe/bounswe2019group5_
 
 - [zemberek-nlp](https://github.com/ahmetaa/zemberek-nlp) is a repository that provides NLP tools for Turkish. This repository covers wide area of NLP in Turkish, from [morphological analysis](https://github.com/ahmetaa/zemberek-nlp/tree/master/morphology) to [text classification](https://github.com/ahmetaa/zemberek-nlp/tree/master/classification). I have also used these tools in my internship period and I have solved all my errors in issues page as they are very helpful to those who have errors while using tools.
 ## Hasan Öztürk
+- [ArduPilot](https://github.com/ArduPilot/ardupilot) is an open source project which aims to develop autopilot softwares and hardwares for any vehicle system imaginable, from conventional airplanes, multirotors, and helicopters, to boats and even submarines. I think it's a great resource for people who are interested in such topics. Generally these systems are designed by some companies and governments which do not share their knowledge.
+- [Aimacode](https://github.com/aimacode) provides implementations of the pseudocode algorithms in the textbook "Artificial Intelligence: A Modern Approach," along with tutorial examples of their usage, emphasizing visualizations that help students understand both the core underlying concepts and the specific ways to invoke the code.
 ## Abdullah Yıldız
 - GitHub's own guides are very useful for learning about [Git](https://guides.github.com/) . Site has several 10-minute-read articles on the most used Git Features( branching,Markdown..) Articles are downloadable in pdf format for later readings. There is also a [Youtube](https://www.youtube.com/githubguides) link in the page for video guides.
 <br><br> 
