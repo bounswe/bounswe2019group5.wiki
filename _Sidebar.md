@@ -15,4 +15,9 @@
 * Kıvanç Ünal
 
 ### Meeting Notes
-* **[Meeting 1](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(13.02.2019))
+* [Meeting 1](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(13.02.2019))
+
+### Assignments
+* [Assignment 1](https://github.com/bounswe/bounswe2019group5/wiki/Research-Page)
+
+### [Communication Plan](https://github.com/bounswe/bounswe2019group5/wiki/Communication-Plan)
