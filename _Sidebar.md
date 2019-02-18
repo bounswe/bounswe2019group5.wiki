@@ -13,3 +13,6 @@
 * **[Meltem Suiçmez](https://github.com/bounswe/bounswe2019group5/wiki/Meltem-Suiçmez)**
 * **[Abdullah Enes Öncü](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Enes-ÖNCÜ)**
 * Kıvanç Ünal
+
+### Meeting Notes
+* **[Meeting 1](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(13.02.2019))
