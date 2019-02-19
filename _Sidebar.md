@@ -1,6 +1,6 @@
 ## [ Group 5 ](https://github.com/bounswe/bounswe2019group5/wiki)
 
-### Group Members
+### 📣Group Members
 
 * **[Ali Meriç Deşer](https://github.com/bounswe/bounswe2019group5/wiki/Ali-Meriç-Deşer)**
 * **[Yusuf Mert Bila](https://github.com/bounswe/bounswe2019group5/wiki/Yusuf-Mert-Bila)**
@@ -14,11 +14,11 @@
 * **[Abdullah Enes Öncü](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Enes-ÖNCÜ)**
 * Kıvanç Ünal
 
-### Meeting Notes
+### 📜Meeting Notes
 * [Meeting 1](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(13.02.2019))
 * [Meeting 2](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-2)
 
-### Assignments
+### 📌Assignments
 * [Assignment 1](https://github.com/bounswe/bounswe2019group5/wiki/Research-Page)
 
-### [Communication Plan](https://github.com/bounswe/bounswe2019group5/wiki/Communication-Plan)
+### 📞[Communication Plan](https://github.com/bounswe/bounswe2019group5/wiki/Communication-Plan)
