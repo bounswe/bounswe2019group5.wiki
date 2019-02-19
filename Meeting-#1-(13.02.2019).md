@@ -45,7 +45,7 @@
 
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
-| **4.1.** | **Everyone** |Weekly face-to-face meetings was arranged on Monday 18:00| - |
+| **4.1.** | **Everyone** |Weekly face-to-face meetings was arranged on Wednesday 18:00| - |
 | **4.2.** | **Abdullah Yıldız, Yusuf Mert Bila, Mahmut Uzunpostalcı** |Communication page will be prepared| 14.02.2019 - 23.59|
 | **4.3.** | **Meltem Suiçmez, Abdullah Enes Öncü, Furkan Kadıoğlu** | Labels will be customized | 17.02.2019 - 23.59|
 | **4.4.** | **Hasan Öztürk** | README will be created which contains team members| 14.02.2019 - 23.59|
