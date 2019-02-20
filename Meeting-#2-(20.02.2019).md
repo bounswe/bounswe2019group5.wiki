@@ -32,7 +32,7 @@
 * **3.2** Requirements were discussed.
 * **3.3** Differences between Slack and Discord were discussed.
 * **3.4** How wiki home page should be was argued.
-* **3.5** B5 is considered to meeting location.
+* **3.5** B5 is considered to be meeting location.
 
 
 
@@ -42,5 +42,6 @@
 | :------: | :-: | :--: | :------: |
 | **1.** | Everyone | Requirements page will be created and filled | 24.02.2019 |
 | **2.** | Everyone | Questions about details of project to ask customer will be determined | 24.02.2019 |
-| **3.** | Meltem | Make contact with customer | 24.02.2019 |
-| **4.** | Everyone | Meeting with customer be | TBA |
+| **3.** | Meltem Suiçmez | Make contact with customer | 24.02.2019 |
+| **4.** | Everyone | Meeting with customer | TBA |
+| **5.** | Meriç Deşer | Create slack channel | 20.02.2019 |
