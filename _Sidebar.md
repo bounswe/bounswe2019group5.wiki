@@ -20,5 +20,6 @@
 
 ### 📌Assignments
 * [Assignment 1](https://github.com/bounswe/bounswe2019group5/wiki/Research-Page)
+* [Assignment 2 Questions](https://github.com/bounswe/bounswe2019group5/wiki/Questions-to-be-clarified-by-customer)
 
 ### 📞[Communication Plan](https://github.com/bounswe/bounswe2019group5/wiki/Communication-Plan)
