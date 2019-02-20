@@ -20,15 +20,19 @@
 <br><br>
 **11.** chat sadece expert ile mi
 <br><br>
-**12.** 
+**12.** natıve language olan bırıyle eslestırıp gunluk konusma
 <br><br>
-**13.**
+**13.** expert learner reddedebılır mı
 <br><br>
-**14.**
+**14.** istediğimiz zaman expert learner ilişkisi bitirilebiliyor mu
 <br><br>
-**15.**
+**15.** şikayet platformu olacak mı
 <br><br>
-**16.**
+**16.** experienced user hangi kritere göre belirlenecek
 <br><br>
-**17.**
+**17.** soru ekleme yapıldıktan sonra soru nasıl approve(accept) edilip de sisteme eklenecek
+<br><br>
+**18.** learnırlara aıt ratıng olacak mı
+<br><br>
+**19.** tag ve keyword ler nasıl belirlenecek.
 <br><br>
