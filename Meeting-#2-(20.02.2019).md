@@ -46,4 +46,4 @@
 | **3.** | Meltem Suiçmez | Make contact with customer | 24.02.2019 - 23.59 |
 | **4.** | Everyone | Meeting with customer | TBA |
 | **5.** | Meriç Deşer | Create slack channel | 20.02.2019 - 23.59 |
-| **6.** | Veli Can Ünal | Improve Labels | 24.02.2019 - 23.59 |
+| **6.** | Veli Can Ünal, Furkan Kadıoğlu | Improve Labels | 24.02.2019 - 23.59 |
