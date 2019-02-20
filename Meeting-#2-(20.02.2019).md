@@ -2,7 +2,7 @@
 
 * Location: Cmpe Student Lounge 
 * Date: 20 February 2019
-* Time: 18:00 - 19.15
+* Time: 17:30 - 19.15
 
 ### Attendees
 
@@ -28,10 +28,10 @@
 
 
 ## 3. Discussion
-* **3.1** 
-* **3.2** 
-* **3.3** 
-* **3.4** 
+* **3.1** Details of description was discussed.
+* **3.2** Requirements were discussed.
+* **3.3** Differences between Slack and Discord were discussed.
+* **3.4** How wiki home page should be was argued.
 
 
 
@@ -39,3 +39,5 @@
 
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
+| **1.** | Everyone | Requirements page will be created and filled | 24.02.2019 |
+| **2.** | Everyone | Questions about details of project to ask customer will be determined | 24.02.2019 |
