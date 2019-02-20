@@ -20,10 +20,10 @@
 
 
 ## 2. Agenda
-* **2.1.** 
-* **2.2.**
-* **2.3.** 
-* **2.4.** 
+* **2.1.** Preparing  a  clear  list  of  questions  to  be  clarified  by  our  customer.
+* **2.2.** Determining how and when the communication  with  our  customer  about  discussing  these  questions will be done.
+* **2.3.** Discussion about organizing our repo, enhancements.
+* **2.4.** Setting a new communication platform on Slack.  
 
 
 
