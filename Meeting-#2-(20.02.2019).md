@@ -41,3 +41,5 @@
 | :------: | :-: | :--: | :------: |
 | **1.** | Everyone | Requirements page will be created and filled | 24.02.2019 |
 | **2.** | Everyone | Questions about details of project to ask customer will be determined | 24.02.2019 |
+| **3.** | Meltem | Make contact with customer | 24.02.2019 |
+| **4.** | Everyone | Meeting with customer | TBA |
