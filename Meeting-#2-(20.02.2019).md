@@ -29,11 +29,12 @@
 
 ## 3. Discussion
 * **3.1** Details of description was discussed.
-* **3.2** Requirements were discussed.
-* **3.3** Differences between Slack and Discord were discussed.
-* **3.4** How wiki home page should be was argued.
-* **3.5** B5 is considered to be meeting location.
-* **3.6** Monthly/Weekly tracking for accomplished tasks was discussed.
+* **3.2** How to communicate with customer is talked.
+* **3.3** Requirements were discussed.
+* **3.4** Differences between Slack and Discord were discussed.
+* **3.5** How wiki home page should be was argued.
+* **3.6** B5 is considered to be meeting location.
+* **3.7** Monthly/Weekly tracking for accomplished tasks was discussed.
 
 
 
@@ -47,3 +48,4 @@
 | **4.** | Everyone | Meeting with customer | TBA |
 | **5.** | Meriç Deşer | Create slack channel | 20.02.2019 - 23.59 |
 | **6.** | Veli Can Ünal, Furkan Kadıoğlu | Improve Labels | 24.02.2019 - 23.59 |
+| **7.** | Meltem Suiçmez | Edit Homepage | 24.02.2019 - 23.59 |
