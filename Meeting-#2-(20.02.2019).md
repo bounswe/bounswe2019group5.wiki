@@ -32,6 +32,7 @@
 * **3.2** Requirements were discussed.
 * **3.3** Differences between Slack and Discord were discussed.
 * **3.4** How wiki home page should be was argued.
+* **3.5** B5 is considered to meeting location.
 
 
 
