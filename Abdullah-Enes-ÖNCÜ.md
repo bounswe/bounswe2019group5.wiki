@@ -2,7 +2,7 @@
 * Computer Engineering, Boğaziçi University (2015 Entrance)
 
 ### Interests
-* Data Structures and Algorithms, Robotics
+* Data Structures and Algorithms, Competitive Programming, Robotics
 
 ### Languages & Technologies
 * C, C++, Java (Proficient)
