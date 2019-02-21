@@ -28,11 +28,11 @@
 <br><br>
 **15.** Can someone complatint about someone? Can a learner complaint a learner if they can chat? Can a learner complaint an expert? Can an expert complaint a learner?
 <br><br>
-**16.** experienced user hangi kritere göre belirlenecek
+**16.** How can we determine experienced users?
 <br><br>
-**17.** soru ekleme yapıldıktan sonra soru nasıl approve(accept) edilip de sisteme eklenecek
+**17.** Which users can add questions? If some experienced user add, how should be the approval system of questions?
 <br><br>
-**18.** learnırlara aıt ratıng olacak mı
+**18.** Should learners have rating system? How?
 <br><br>
-**19.** tag ve keyword ler nasıl belirlenecek.
+**19.** How should tags and keywords are determined? Who should do it?
 <br><br>
