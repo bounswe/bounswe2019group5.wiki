@@ -10,16 +10,16 @@
 * **[Hasan Öztürk](https://github.com/bounswe/bounswe2019group5/wiki/Hasan-Öztürk)**
 * **[Abdullah Yıldız](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Yıldız)**
 * **[Selamettin Dirik](https://github.com/bounswe/bounswe2019group5/wiki/Selamettin-Dirik)**
-* **[Meltem Suiçmez](https://github.com/bounswe/bounswe2019group5/wiki/Meltem-Suiçmez)**
+* **[Meltem Suiçmez (Communicator)](https://github.com/bounswe/bounswe2019group5/wiki/Meltem-Suiçmez)**
 * **[Abdullah Enes Öncü](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Enes-ÖNCÜ)**
 * Kıvanç Ünal
 
 ### 📜Meeting Notes
-* [Meeting 1](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(13.02.2019))
-* [Meeting 2](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%232-(20.02.2019))
+* [Meeting 1 (13.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(13.02.2019))
+* [Meeting 2 (20.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%232-(20.02.2019))
 
 ### 📌Assignments
 * [Assignment 1](https://github.com/bounswe/bounswe2019group5/wiki/Research-Page)
 * [Assignment 2 Questions](https://github.com/bounswe/bounswe2019group5/wiki/Questions-to-be-clarified-by-customer)
 
-### 📞[Communication Plan](https://github.com/bounswe/bounswe2019group5/wiki/Communication-Plan)
+### 📞[Team Communication Plan](https://github.com/bounswe/bounswe2019group5/wiki/Communication-Plan)
