@@ -1,32 +1,32 @@
-**1.** Eğitim materyali hangi formatta ve nasıl sağlanacak.
+**1.** How the customer supply education materials and questions and in which format?
 <br><br>
-**2.** Girişte ben expertim şuan ve ben leranerım şuan diye bi ayrım olacak mı, yoksa girdikten sonra mı olacak.
+**2.** How experts and learners are distinguished when registering or can a user be both expert and user?
 <br><br>
-**3.** Üyelik için hangi bilgiler gerekecek
+**3.** What informations are required for registration?
 <br><br>
-**4.** Expert detection nasıl sağlanacak
+**4.** How can we detect a user is suitable to be expert when he/she wants to be expert?
 <br><br>
-**5.** Sorular static mi dinamik mi sınav için
+**5.** Are the initial quiz question dynamic or static? It means whether someone add new questions to system or not.
 <br><br>
-**6.** Seviye atlamak için sınav gerekecek mi
+**6.** How can someone finish a level and qualify to next level? 
 <br><br>
-**7.** Skip exam var mı
+**7.** Can a user skip the initial quiz in order to start from beginner level?
 <br><br>
-**8.** Expert önermeyi nasıl yapacaz, kriterler neler olacak.
+**8.** How application suggest experts to learners when they want to send their essays to an expert?
 <br><br>
-**9.** expert rating nasıl olacak
+**9.** How should be rating experts?
 <br><br>
-**10.** expert learner iletişiminde chat olacak mı
+**10.** How should be expert learner communication? Should it be with chat or annotation?
 <br><br>
-**11.** chat sadece expert ile mi
+**11.** With whom a user can chat with? (learner-learner?, learner-expert, expert-expert)
 <br><br>
-**12.** natıve language olan bırıyle eslestırıp gunluk konusma
+**12.** What are the details of chat after matching up native-speakers and learner. Should it be randomly matched-up?
 <br><br>
-**13.** expert learner reddedebılır mı
+**13.** Can an expert reject a learner?
 <br><br>
-**14.** istediğimiz zaman expert learner ilişkisi bitirilebiliyor mu
+**14.** Can expert or learner terminate the relation between them? It means when they start to communication on an essay, can one of them give up?
 <br><br>
-**15.** şikayet platformu olacak mı
+**15.** Can someone complatint about someone? Can a learner complaint a learner if they can chat? Can a learner complaint an expert? Can an expert complaint a learner?
 <br><br>
 **16.** experienced user hangi kritere göre belirlenecek
 <br><br>
