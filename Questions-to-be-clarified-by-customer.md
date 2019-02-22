@@ -1,5 +1,9 @@
-**1.** How the customer supply education materials and questions and in which format?
-<br><br>
+<details>
+<summary> 
+<strong>1. How the customer supply education materials and questions and in which format? </strong>
+</summary>
+<br>
+</details>
 **2.** How experts and learners are distinguished when registering or can a user be both expert and user?
 <br><br>
 **3.** What informations are required for registration?
