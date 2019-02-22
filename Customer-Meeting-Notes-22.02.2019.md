@@ -1,3 +1,19 @@
+## 1. Details
+
+* Location: BM A4
+* Date: 22 February 2019
+* Time: 09:00 - 10:00
+
+### Attendees
+
+* Yusuf Mert Bila
+* Furkan Kadıoğlu
+* Selamettin Dirik
+* Hasan Öztürk
+* Meltem Suiçmez
+
+
+## 2. Questions and Answers 
 <details>
 <summary> 
 <strong>1. How the customer supply education materials and questions and in which format? </strong>
