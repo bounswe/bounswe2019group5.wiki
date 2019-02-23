@@ -11,12 +11,8 @@
 
 ## Definitions
 
-* **Guest**: A person who is not registered.
 * **User**: A person who is signed in to the system.
-* **Learner**: A user who select one language to learn.
-* **Expert**: A user who accept essays in one language to review.
-* **Chat**: Users shall contact other users in order to improve colloquial language.
-* **Essay**: Writing assignment which is sent to experts.
+
 
 
 # **Requirements**
@@ -60,12 +56,32 @@
 <details>
 <summary> <strong>2.1.Availability and Accessibility </strong> </summary>
 
-* 2.1.1. The system should work on any web browsers except old versions of IE. 
+* 2.1.1. The system should work on Android any web browsers except old versions of IE. 
   * 2.1.2 The system should be accessible everytime.
   * 2.1.3 If a failure happens, the problem should be fixed within 1 hour
   * 2.1.4 l
 
 
+ 
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong>2.2. Performance </strong> </summary>
+
+* 2.2.1. The system shall be able handle 1000 online users at any time. 
+* 2.2.2  The system shall be able to respond to the requests at most within 5 seconds.
+ 
+</details>
+</ul>
+
+
+<ul>
+<details>
+<summary> <strong>2.3. Annotations </strong> </summary>
+
+* 2.3.1.  W3C Web Annotation Data Model shall be used for writing exercises which are annotated by learners and users.
  
 </details>
 </ul>
