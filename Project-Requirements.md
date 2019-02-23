@@ -24,9 +24,10 @@
 <summary>  <strong>1.1. User Requirements </strong> </summary>
 
 * **1.1.1. Registration and Login**
-  * **1.1.1.1.** Users shall be able to either create an account or continue as guest user.
-  * **1.1.1.1.** If users select creating an account, then they shall be able to sign up by providing necessary personal information.
-  * **1.1.1.2.** Users shall be able to login to application by providing his/her username or email and password.
+    * **1.1.1.1.** Users shall be able to either create an account or continue as guest user.
+    * **1.1.1.2.** If users select creating an account, then they shall be able to sign up by providing necessary personal information.
+    * **1.1.1.3.** Users shall be able to login to application by providing his/her username or email and password.
+    * **1.1.1.4.** User must create an account of only one of the learner and expert.
 
 * **1.1.2. Course Material**
   * **1.1.2.1.** Users shall be able to select any language he/she wants.
