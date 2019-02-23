@@ -10,12 +10,9 @@
 # **Glossary**
 
 ## Definitions
-* **Guest**: A person who is not registered.
+
 * **User**: A person who is signed in to the system.
-* **Learner**: A user who select one language to learn.
-* **Expert**: A user who accept essays in one language to review.
-* **Chat**: Users shall contact other users in order to improve colloquial language.
-* **Essay**: Writing assignment which is sent to experts.
+
 
 
 # **Requirements**
@@ -34,21 +31,11 @@
 * **1.1.2. Course Material**
   * **1.1.2.1.** Users shall be able to apply to any language he/she wants.
   * **1.1.2.2.** Users shall be able to take the proficiency exam for the chosen languages.
-  * **1.1.2.3.** Users shall be able to skip the proficiency test and start as a Beginner.
-  * **1.1.2.4.** Users shall be able to suggest new material for a language.
-  * **1.1.2.5.** Users shall be able to access the lower level contents.
-  * **1.1.2.6.** Users shall be able to suggest new material for a language.
-  * **1.1.2.7.** Experts shall be able to review and  approve suggested new materials to the system.
-  * **1.1.2.7.** Users shall be able to search material using keywords and tags.
+  * **1.1.2.3.** Users shall be able to suggest new material for a language.
+  * **1.1.2.4.** Users shall be able to search material using keywords and tags.
 
-* **1.1.3. In Application Interactions**
-  * **1.1.3.1.** Users shall be able to submit writing exercises to experts of their choosing.
-  * **1.1.3.2.** Experts shall be able to reject evaluating writing exercises.
-  * **1.1.3.3.** Users shall be able to send message requests to native speakers of a language they are learning.
 
-* **1.1.4. User Ratings**
-  * **1.1.4.1.** Users should be able to rate experts after they sent them a writing exercise to grade.
-  * **1.1.4.2.** Users should be able to rate native speakers they've chatted with.
+
  
 </details>
 </ul>
@@ -59,15 +46,7 @@
 
 * **1.2.1. Sign Up**
   * **1.2.1.1.** Users shall be able to sign up by providing an appropriate password, an e-mail address, a name and a surname.
-
-* **1.2.2. User Progress**
-  * **1.2.1.1.** The system shall provide a Progress(Statistics) Page for users for monitoring their status of learning progress.
-
-* **1.2.3. Expert Recommendation**
-  * **1.2.1.1.** The system shall recommend experts to users to evaluate their writings according to the experts' ratings, the user's level and the topic of the writing exercise.
-
-* **1.2.4. Adding Suggested Material**
-  * **1.4.1.1.** The system shall add and integrate new suggested materials to the platform when they've been approved by experts.
+ 
 </details>
 </ul>
 
@@ -75,10 +54,14 @@
 
 <ul>
 <details>
-<summary> <strong>1.1. User Basics</strong> </summary>
+<summary> <strong>2.1.Availability and Accessibility </strong> </summary>
 
-* **1.1.1. Sign Up**
-  * **1.1.1.1.** Users shall be able to sign up by providing an appropriate password, an e-mail address, a name and a surname.
+* 2.1.1. The system should work on any web browsers except old versions of IE. 
+  * 2.1.2 The system should be accessible everytime.
+  * 2.1.3 If a failure happens, the problem should be fixed within 1 hour
+  * 2.1.4 l
+
+
  
 </details>
 </ul>
