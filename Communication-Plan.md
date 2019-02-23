@@ -16,12 +16,13 @@
 
 | Who | Why | When | Where | How |
 |:-:|:-:|:-:|:-:|:-:|
-| All team members | Weekly Meeting & Assignments | Wednesday 18.00 | BM Student Lounge | Face-to-face |
+| All team members | Weekly Meeting & Assignments | Wednesday 18.00 | BM Student Lounge / B5 | Face-to-face |
 | All team members | Urgent issues | Whenever Necessary | Online | Phone, WhatsApp or Video Call |                                 
-| All team members | Project related issues | All the time | Online | Github, WhatsApp and Mail |
+| All team members | Project related issues | All the time | Online | Github, Slack,  WhatsApp and Mail |
 
 ## Online Communication Channels
 
 1) GitHub
-2) E-Mail
+2) Slack
 3) WhatsApp
+4) E-Mail
