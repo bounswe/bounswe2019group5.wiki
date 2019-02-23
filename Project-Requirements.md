@@ -10,7 +10,7 @@
 # **Glossary**
 
 ## Definitions
-
+* **Guest**: A person who is not registered.
 * **User**: A person who is signed in to the system.
 
 
@@ -33,6 +33,7 @@
   * **1.1.2.2.** Users shall be able to take the proficiency exam for the chosen languages.
   * **1.1.2.3.** Users shall be able to suggest new material for a language.
   * **1.1.2.4.** Users shall be able to search material using keywords and tags.
+  * **1.1.2.5.** Users shall make requests to other users in order to contact and send an essay.
 
 
 
