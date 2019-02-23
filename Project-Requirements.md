@@ -1,8 +1,6 @@
 # Index
 
 * [Glossary](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#glossary)
-  * [Definitions](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#definitions)
-  * [Technical Terms](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#technical-terms)
 * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#requirements)
   * [Functional Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#1-functional-requirements)
   * [Nonfunctional Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#2-nonfunctional-requirements)
