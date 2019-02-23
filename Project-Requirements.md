@@ -1,11 +1,11 @@
 # Index
 
-* [Glossary](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Specification#glossary)
-  * [Definitions](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Specification#definitions)
-  * [Technical Terms](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Specification#technical-terms)
-* [Requirements](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Specification#requirements)
-  * [Functional Requirements](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Specification#1-functional-requirements)
-  * [Nonfunctional Requirements](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Specification#2-nonfunctional-requirements)
+* [Glossary](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#glossary)
+  * [Definitions](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#definitions)
+  * [Technical Terms](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#technical-terms)
+* [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#requirements)
+  * [Functional Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#1-functional-requirements)
+  * [Nonfunctional Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements#2-nonfunctional-requirements)
 
 # **Glossary**
 
