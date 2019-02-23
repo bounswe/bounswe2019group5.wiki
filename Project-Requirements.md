@@ -81,7 +81,19 @@
 <details>
 <summary> <strong>2.3. Annotations </strong> </summary>
 
-* 2.3.1.  W3C Web Annotation Data Model shall be used for writing exercises which are annotated by learners and users.
+* 2.3.1.  W3C Web Annotation Data Model shall be used for writing exercises which are annotated by learners and experts.
+
  
 </details>
 </ul>
+
+<ul>
+<details>
+<summary> <strong>2.4. Security and Reliability </strong> </summary>
+
+* 2.4.1.  
+
+ 
+</details>
+</ul>
+
