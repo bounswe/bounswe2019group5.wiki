@@ -17,7 +17,14 @@
 * **Expert**: A user who accept essays in one language to review.
 * **Chat**: Users shall contact other users in order to improve colloquial language.
 * **Essay**: Writing assignment which is sent to experts.
+* **HTTPS**: The secure version of the standard “hypertext transfer protocol” your web browser uses when communicating with websites.
+* **Authorization**: Authorization is a security mechanism used to determine user/client privileges.
 
+* **Header injection**: A general class of web application security vulnerability which occurs when Hypertext Transfer Protocol (HTTP) headers are dynamically generated based on user input.
+
+* **HTML sanitization**: The process of examining an HTML document and producing a new HTML document that preserves only whatever tags are designated "safe" and desired.
+
+* **GDPR**:General Data Protection Regulation  is to better protect the personal data of European Union data subjects.
 
 
 
