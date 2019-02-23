@@ -52,6 +52,15 @@
 
 * **1.2.1. Sign Up**
   * **1.2.1.1.** Users shall be able to sign up by providing an appropriate password, an e-mail address, a name and a surname.
+
+* **1.2.2. Communication System**
+  * **1.2.2.1.** Users shall be able to communicate with other users.
+ 
+* **1.2.3. Rating System**
+  * **1.2.3.1.** Users shall be able to rate the other users.
+
+* **1.2.4. Recommendation System**
+  * **1.2.4.1.** Users shall be able to get recommendation for their needs.
  
 </details>
 </ul>
