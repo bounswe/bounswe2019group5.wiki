@@ -17,6 +17,8 @@
 * **Expert**: A user who accept essays in one language to review.
 * **Chat**: Users shall contact other users in order to improve colloquial language.
 * **Essay**: Writing assignment which is sent to experts.
+* **DDoS**: 
+* **DDoS Protection Vendors**: 
 
 
 
@@ -98,7 +100,9 @@
 
 * 2.4.1. The system should encrypt the traffic between browser and web server by using HTTPS
 
-* 2.4.2. The system should use input validation to prevent  
+* 2.4.2. The system should use input validation to prevent SQL injection
+* 2.4.3. The system should be able to detect excessive amount of request at that moment and lead them into DDOS Protection Vendors
+* 2.4.4
  
 </details>
 </ul>
