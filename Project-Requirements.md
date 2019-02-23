@@ -64,7 +64,7 @@
 * 2.1.1. The system should work on Android any web browsers except old versions of IE. 
   * 2.1.2 The system should be accessible everytime.
   * 2.1.3 If a failure happens, the problem should be fixed within 1 hour
-  * 2.1.4 l
+  * 2.1.4 The application shall be provided for web, android and ios platforms
 
 
  
@@ -96,8 +96,9 @@
 <details>
 <summary> <strong>2.4. Security and Reliability </strong> </summary>
 
-* 2.4.1.  
+* 2.4.1. The system should encrypt the traffic between browser and web server by using HTTPS
 
+* 2.4.2. The system should use input validation to prevent  
  
 </details>
 </ul>
