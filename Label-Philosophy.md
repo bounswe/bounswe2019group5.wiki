@@ -1,3 +1,5 @@
+#### **Editors:** [_Furkan Kadıoğlu_](https://github.com/bounswe/bounswe2019group5/wiki/Furkan-Kadıoğlu), [_Velican Ünal_](https://github.com/bounswe/bounswe2019group5/wiki/Veli-Can-ÜNAL)
+
 ### **Effort**
 
 **"Effort: High"**
