@@ -13,6 +13,9 @@
 * **[Meltem Suiçmez (Communicator)](https://github.com/bounswe/bounswe2019group5/wiki/Meltem-Suiçmez)**
 * **[Abdullah Enes Öncü](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Enes-ÖNCÜ)**
 
+### 💻 Project
+* [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements)
+
 ### 💼 Customer Meeting Notes
 * [Customer Meeting 1 (22.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Customer-Meeting-Notes-22.02.2019)
 
