@@ -11,8 +11,12 @@
 
 ## Definitions
 
+* **Guest**: A person who is not registered.
 * **User**: A person who is signed in to the system.
-
+* **Learner**: A user who select one language to learn.
+* **Expert**: A user who accept essays in one language to review.
+* **Chat**: Users shall contact other users in order to improve colloquial language.
+* **Essay**: Writing assignment which is sent to experts.
 
 
 # **Requirements**
