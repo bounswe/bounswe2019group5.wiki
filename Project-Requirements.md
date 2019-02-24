@@ -80,17 +80,28 @@
 <details>
 <summary> <strong>1.2. System requirements</strong> </summary>
 
-* **1.2.1. Sign Up**
-  * **1.2.1.1.** Users shall be able to sign up by providing an appropriate password, an e-mail address, a name and a surname.
+ * **1.2.1 Recommedentation**
+	* **1.2.1.1** System should provide a tool for recommend an expert to a learner.
+	* **1.2.1.2** System should consider the rating of expert and learner when recommendation.
+ * **1.2.2 Search**
+	* **1.2.1.1** System will search content with keywords and tags.
+	* **1.2.1.2** System should search with different search types
+		* **1.2.1.2.1** Semantic search.
+		* **1.2.1.2.2** Content search.
+ * **1.2.3 Education Language**
+	* **1.2.1.1** System will supply materials for learners of different languages.
+ * **1.2.4 Commenting and Rating**
+	* **1.2.4.1** System should provide an interface for users to comment or rate other users.
+ * **1.2.5 Annotation**
+	* **1.2.5.1** System should support an annotation system so that the writing exercise can be annotated by both the learner and the experts.
+ * **1.2.6 Communication System**
+	* **1.2.6.1** System should provide an interface for daily conversation between learner and expert.
+	* **1.2.6.2** System should provide an interface for chat with native speakers.
+ * **1.2.7 Adding New Learning Materials**
+	* **1.2.7.1** System should provide a tool for adding new learning materials.
+	* **1.2.7.2** System should provide a way to approval of new materials.
+		* **1.2.7.2.1** New material should be rated by experienced users.
 
-* **1.2.2. Communication System**
-  * **1.2.2.1.** Users shall be able to communicate with other users.
- 
-* **1.2.3. Rating System**
-  * **1.2.3.1.** Users shall be able to rate the other users.
-
-* **1.2.4. Recommendation System**
-  * **1.2.4.1.** Users shall be able to get recommendation for their needs.
  
 </details>
 </ul>
