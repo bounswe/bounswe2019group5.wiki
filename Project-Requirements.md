@@ -128,7 +128,7 @@
 
 <ul>
 <details>
-<summary> <strong>2.1.Availability and Accessibility </strong> </summary>
+<summary> <strong>2.1. Availability and Accessibility </strong> </summary>
 
 * **2.1.1.** The system should work on Android any web browsers except old versions of IE. 
 * **2.1.2.** The system should be accessible everytime.
@@ -139,7 +139,7 @@
 
 <ul>
 <details>
-<summary> <strong>2.2.Performance and Response time</strong> </summary>
+<summary> <strong>2.2. Performance and Response time</strong> </summary>
 
 * **2.2.1.** The system shall block an excessive amount of access requests made in a short amount of time.
 * **2.2.2.** The system shall back up user-expert messages once a month.
@@ -160,7 +160,7 @@
 
 <ul>
 <details>
-<summary> <strong>2.4.Reliability</strong> </summary>
+<summary> <strong>2.4. Reliability</strong> </summary>
 
 * **2.4.1.** The system shall endure up to 250 users without breaking.
 * **2.4.2.** The system shall provide materials to searches within 3 seconds
@@ -169,7 +169,7 @@
 
 <ul>
 <details>
-<summary> <strong>2.5. Security and Reliability </strong> </summary>
+<summary> <strong>2.5. Security </strong> </summary>
 
 * **2.5.1.** The system should encrypt the traffic between browser and web server by using HTTPS
 * **2.5.2.** The system should use input validation.
@@ -184,7 +184,7 @@
 <details>
 <summary> <strong>2.6. Privacy and GDPR </strong> </summary>
 
-* **2.6.1.** The system should have a privacy policy and this policy should be seen easily by users .
+* **2.6.1.** The system should have a privacy policy and this policy should be seen easily by users.
 * **2.6.2.** The user should have right to object processing of data for direct marketing
 * **2.6.3.** The user should have right to object processing that is based on profiling
 * **2.6.4.** The system should not collect or try to predict users personal data like religious, gender identitiy , race, political leanings
