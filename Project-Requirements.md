@@ -11,6 +11,7 @@
 * **Advanced Search**: Finds exercises with respect to exercises' type, topic, difficulty and scope.
 * **Authorization**: Authorization is a security mechanism used to determine user/client privileges.
 * **Chat**: Users shall contact other users in order to improve colloquial language.
+* **Content Search**: Finding exercises with keywords and tags, system will bring only exact matches.
 * **Essay**: Writing assignment which is sent to experts.
 * **Expert**: A user who accept essays in one language to review.
 * **GDPR**:General Data Protection Regulation  is to better protect the personal data of European Union data subjects.
@@ -19,7 +20,7 @@
 * **HTML sanitization**: The process of examining an HTML document and producing a new HTML document that preserves only whatever tags are designated "safe" and desired.
 * **HTTPS**: The secure version of the standard “hypertext transfer protocol” your web browser uses when communicating with websites.
 * **Learner**: A user who select one language to learn.
-* **Semantic Search**: Finds exercises with respect to exercises' subjects.
+* **Semantic Search**: Finding exercises with keywords and tags, system will bring related exercises.
 
 
 # **Requirements**
