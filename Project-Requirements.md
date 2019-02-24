@@ -115,6 +115,8 @@
  * **1.2.9 Progress & Statistics**
 	* **1.2.9.1** System should provide an interface to let user to track he/she can monitor his/her progress.
 	* **1.2.9.2** System should also provide statistics of ratio of completed exercises, average grade and achievements.
+ * **1.2.10 Automatic Grading**
+	* **1.2.10.1** System should automatically grade listening, reading, grammar and vocabulary exercises and should be capable of highlighting correct answer if the provided one by the user is wrong.
 
  
 </details>
