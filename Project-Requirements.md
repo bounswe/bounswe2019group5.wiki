@@ -101,7 +101,7 @@
 	* **1.2.5.1** System should support an annotation system so that the writing exercise can be annotated by both the learner and the experts.
  * **1.2.6 Communication System**
 	* **1.2.6.1** System should have the substructure and provide an interface for communication between learner and expert for writing exercises.
-	* **1.2.6.2** System should provide an interface for chat with native speakers	substructure.
+	* **1.2.6.2** System should provide an interface for chat with native speakers	substructure and require expert permission.
  * **1.2.7 Adding New Learning Materials**
 	* **1.2.7.1** System should provide a tool for adding new learning materials.
 	* **1.2.7.2** System should provide a way to approval of new materials.
