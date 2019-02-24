@@ -23,9 +23,9 @@
 * **Input validation**: the proper testing of any input supplied by a user or application.
 * **Learner**: A user who select one language to learn.
 * **Native Speaker**: User who registered his/her nation with the stated  language as the spoken language of that nation.
-* **Request**: The message that the system send while communicating with server-side or client-side
+* **Request**: The message that the system send while communicating with server-side or client-side.
 * **Semantic Search**: Finding exercises with keywords and tags, system will bring related exercises.
-* **Server-side**: The environment that runs scripts on a web server
+* **Server-side**: The environment that runs scripts on a web server.
 
 ***
 
@@ -93,17 +93,17 @@
 
  * **1.2.1 Recommedentation**
 	* **1.2.1.1** System should provide a tool for recommend an expert to a learner.
-	* **1.2.1.2** System should consider the rating of expert and learner when recommendation.
+	* **1.2.1.2** System shall consider the rating of expert and learner when recommendation.
  * **1.2.2 Search**
-	* **1.2.1.1** System will search content with keywords and tags.
-	* **1.2.1.2** System should search with different search types
+	* **1.2.1.1** System shall search content with keywords and tags.
+	* **1.2.1.2** System should search with different search types:
 		* **1.2.1.2.1** Semantic search.
 		* **1.2.1.2.2** Content search.
  * **1.2.3 Education Language**
-	* **1.2.1.1** System will supply materials for learners of different languages.
+	* **1.2.1.1** System shall supply materials for learners of different languages.
  * **1.2.4 Commenting and Rating**
 	* **1.2.4.1** System should provide an interface for users to comment or rate other users.
-	* **1.2.4.2** System should also keep these comments and evaluate overall ratings for the relevant user profiles
+	* **1.2.4.2** System should also keep these comments and evaluate overall ratings for the relevant user profiles.
  * **1.2.5 Annotation**
 	* **1.2.5.1** System should support an annotation system so that the writing exercise can be annotated by both the learner and the experts.
  * **1.2.6 Communication System**
@@ -111,16 +111,16 @@
 	* **1.2.6.2** System should provide an interface for chat with native speakers	substructure and require expert permission.
  * **1.2.7 Adding New Learning Materials**
 	* **1.2.7.1** System should provide a tool for adding new learning materials.
-	* **1.2.7.2** System should provide a way to approval of new materials.
+	* **1.2.7.2** System should provide a way to approve to add new materials.
 		* **1.2.7.2.1** New material should be rated by experienced users.
  * **1.2.8 Apparency & Privacy**
-	* **1.2.8.1** System should maintain the privacy with restricting the user profiles from guest users.
+	* **1.2.8.1** System should maintain the privacy by restricting the user profiles from guest users.
 	* **1.2.8.2** System should restrict guest users from rating & commenting for the user profiles.
  * **1.2.9 Progress & Statistics**
-	* **1.2.9.1** System should provide an interface to let user to track he/she can monitor his/her progress.
+	* **1.2.9.1** System should provide an interface to let user track and monitor his/her progress.
 	* **1.2.9.2** System should also provide statistics of ratio of completed exercises, average grade and achievements.
  * **1.2.10 Automatic Grading**
-	* **1.2.10.1** System should automatically grade listening, reading, grammar and vocabulary exercises and should be capable of highlighting correct answer if the provided one by the user is wrong.
+	* **1.2.10.1** System shall automatically grade listening, reading, grammar and vocabulary exercises and shall be capable of highlighting  the correct answer if the provided one by the user is wrong.
 
  
 </details>
@@ -134,8 +134,8 @@
 
 * **2.1.1.** The system should work on Android any web browsers except old versions of IE. 
 * **2.1.2.** The system should be accessible everytime.
-* **2.1.3.** If a failure happens, the problem should be fixed within 1 hour
-* **2.1.4.** The application shall be provided for web and android platforms
+* **2.1.3.** If a failure happens, the problem should be fixed within 1 hour.
+* **2.1.4.** The application shall be provided for web and android platforms.
 </details>
 </ul>
 
@@ -165,7 +165,7 @@
 <summary> <strong>2.4. Reliability</strong> </summary>
 
 * **2.4.1.** The system shall endure up to 250 users without breaking.
-* **2.4.2.** The system shall provide materials to searches within 3 seconds
+* **2.4.2.** The system shall provide materials to searches within 3 seconds.
 </details>
 </ul>
 
@@ -173,10 +173,10 @@
 <details>
 <summary> <strong>2.5. Security </strong> </summary>
 
-* **2.5.1.** The system should encrypt the traffic between browser and web server by using HTTPS
+* **2.5.1.** The system should encrypt the traffic between browser and web server by using HTTPS.
 * **2.5.2.** The system should use input validation.
-* **2.5.3.** The authorization should always be done on the server side
-* **2.5.4.** The system should not use redirect to prevent header injection
+* **2.5.3.** The authorization should always be done on the server side.
+* **2.5.4.** The system should not use redirect to prevent header injection.
 * **2.5.5.** The system should sanitize the user input. 
 </details>
 </ul>
@@ -187,8 +187,8 @@
 <summary> <strong>2.6. Privacy and GDPR </strong> </summary>
 
 * **2.6.1.** The system should have a privacy policy and this policy should be seen easily by users.
-* **2.6.2.** The user should have right to object processing of data for direct marketing
-* **2.6.3.** The user should have right to object processing that is based on profiling
-* **2.6.4.** The system should not collect or try to predict users personal data like religious, gender identitiy , race, political leanings
+* **2.6.2.** The user should have right to object processing of data for direct marketing.
+* **2.6.3.** The user should have right to object processing that is based on profiling.
+* **2.6.4.** The system should not collect or try to predict users personal data like religious, gender identitiy , race, political leanings.
 </details>
 </ul>
