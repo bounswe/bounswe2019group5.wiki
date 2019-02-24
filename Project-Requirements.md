@@ -27,6 +27,8 @@
 * **Semantic Search**: Finding exercises with keywords and tags, system will bring related exercises.
 * **Server-side**: The environment that runs scripts on a web server
 
+***
+
 # **Requirements**
 
 ## 1. Functional Requirements
