@@ -112,6 +112,9 @@
  * **1.2.8 Apparency & Privacy**
 	* **1.2.8.1** System should maintain the privacy with restricting the user profiles from guest users.
 	* **1.2.8.2** System should restrict guest users from rating & commenting for the user profiles.
+ * **1.2.9 Progress & Statistics**
+	* **1.2.9.1** System should provide an interface to let user to track he/she can monitor his/her progress.
+	* **1.2.9.2** System should also provide statistics of ratio of completed exercises, average grade and achievements.
 
  
 </details>
