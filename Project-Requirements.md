@@ -10,7 +10,7 @@
 ## Definitions
 * **Advanced Search**: Finds exercises with respect to exercises' type, topic, difficulty and scope.
 * **Authorization**: Authorization is a security mechanism used to determine user/client privileges.
-* **Chat**: Users shall contact other users in order to improve colloquial language.
+* **Chat**: Communication with other users via texting on the platform in order to improve colloquial language.
 * **Client-side** : The environment that runs scripts on a browser.
 * **Content Search**: Finding exercises with keywords and tags, system will bring only exact matches.
 * **Essay**: Writing assignment which is sent to experts.
@@ -22,6 +22,7 @@
 * **HTTPS**: The secure version of the standard “hypertext transfer protocol” your web browser uses when communicating with websites.
 * **Input validation**: the proper testing of any input supplied by a user or application.
 * **Learner**: A user who select one language to learn.
+* **Native Speaker**: User who registered his/her nation with the stated  language as the spoken language of that nation.
 * **Request**: The message that the system send while communicating with server-side or client-side
 * **Semantic Search**: Finding exercises with keywords and tags, system will bring related exercises.
 * **Server-side**: The environment that runs scripts on a web server
@@ -55,19 +56,20 @@
     * **1.1.3.4.** Users shall communicate her/his expert via chat.
     * **1.1.3.5.** Experts shall be able to reject an essay request.
 * **1.1.4 Annotation in writing exercise**
-    * **1.1.4.1** Users shall annotate essays for writing exercise.
-    * **1.1.4.2** Users shall comment to annotations.
+    * **1.1.4.1** Users shall be able to annotate essays for writing exercise.
+    * **1.1.4.2** Users shall be able to comment to annotations.
     * **1.1.4.3** Users shall be able to annotate images or texts.
 * **1.1.5 Chat**
-    * **1.1.5.1** Users shall send a request for the chat with other users.
+    * **1.1.5.1** Users shall be able to send chat requests to native speakers of a language they are learning.
     * **1.1.5.2** Users shall see and accept requests.
+    * **1.1.5.3** Users shall be able to chat with other users who accepted the chat request. 
 * **1.1.6 Tracking for progress**
     * **1.1.6.1** Users shall track progress and what she/he accomplished.
     * **1.1.6.2** Users shall be able to see statistics about the ratio of completed exercises.
     * **1.1.6.3** Users shall be able to view average grade and achievements.
 * **1.1.7 Rating & Comment**
     * **1.1.7.1** Users shall view one user's rates and comments about her/him for her/his languages.
-    * **1.1.7.2** Users shall be able to vote users who they can chat or send an essay.
+    * **1.1.7.2** Users shall be able to vote users who they've chatted or sent an essay.
     * **1.1.7.3** Users shall be able to comment about users who they can chat or send an essay.
 * **1.1.8 Search**
     * **1.1.8.1.** Users shall do the semantic search by using keywords.
