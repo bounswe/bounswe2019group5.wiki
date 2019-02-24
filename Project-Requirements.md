@@ -119,27 +119,21 @@
 <ul>
 <details>
 <summary> <strong>2.1.Availability and Accessibility </strong> </summary>
-
 * 2.1.1. The system should work on Android any web browsers except old versions of IE. 
   * 2.1.2 The system should be accessible everytime.
   * 2.1.3 If a failure happens, the problem should be fixed within 1 hour
-  * 2.1.4 The application shall be provided for web, android and ios platforms
-
-
- 
+  * 2.1.4 The application shall be provided for web and android platforms
 </details>
 </ul>
 
 <ul>
 <details>
-<summary> <strong>2.2. Performance </strong> </summary>
-
-* 2.2.1. The system shall be able handle 1000 online users at any time. 
-* 2.2.2  The system shall be able to respond to the requests at most within 5 seconds.
- 
+<summary> <strong>2.2.Performance and Response time</strong> </summary>
+* 2.2.1.The system shall block an excessive amount of access requests made in a short amount of time.
+* 2.2.2. The system shall back up user-expert messages once a month.
+* 2.2.3. The system shall use encryption for user messages and passwords.
 </details>
 </ul>
-
 
 <ul>
 <details>
@@ -151,15 +145,33 @@
 </details>
 </ul>
 
+
 <ul>
 <details>
-<summary> <strong>2.4. Security and Reliability </strong> </summary>
+<summary> <strong>2.4.Reliability</strong> </summary>
+* 2.4.1.The system shall endure up to 250 users without breaking.
+* 2.4.2 The system shall provide materials to searches within 3 seconds
+</details>
+</ul>
 
-* 2.4.1. The system should encrypt the traffic between browser and web server by using HTTPS
+<ul>
+<details>
+<summary> <strong>2.5. Security and Reliability </strong> </summary>
+* 2.5.1. The system should encrypt the traffic between browser and web server by using HTTPS
+* 2.5.2. The system should use input validation.
+* 2.5.3. The authorization should always be done on the server side
+* 2.5.4 The system should not use redirect to prevent header injection
+* 2.5.5 The system should sanitize the user input. 
+</details>
+</ul>
 
-* 2.4.2. The system should use input validation to prevent SQL injection
-* 2.4.3. The system should be able to handle excessive amount of request in a moment
-* 2.4.4
- 
+
+<ul>
+<details>
+<summary> <strong>2.6. Privacy and GDPR </strong> </summary>
+* 2.6.1. The system should have a privacy policy and this policy should be seen easily by users .
+* 2.6.2. The user should have right to object processing of data for direct marketing
+* 2.6.3. The user should have right to object processing that is based on profiling
+* 2.6.4. The system should not collect or try to predict users personal data like religious, gender identitiy , race, political leanings
 </details>
 </ul>
