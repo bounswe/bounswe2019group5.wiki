@@ -11,6 +11,7 @@
 * **Advanced Search**: Finds exercises with respect to exercises' type, topic, difficulty and scope.
 * **Authorization**: Authorization is a security mechanism used to determine user/client privileges.
 * **Chat**: Users shall contact other users in order to improve colloquial language.
+* **Client-side** : The environment that runs scripts on a browser.
 * **Content Search**: Finding exercises with keywords and tags, system will bring only exact matches.
 * **Essay**: Writing assignment which is sent to experts.
 * **Expert**: A user who accept essays in one language to review.
@@ -19,9 +20,11 @@
 * **Header injection**: A general class of web application security vulnerability which occurs when Hypertext Transfer Protocol (HTTP) headers are dynamically generated based on user input.
 * **HTML sanitization**: The process of examining an HTML document and producing a new HTML document that preserves only whatever tags are designated "safe" and desired.
 * **HTTPS**: The secure version of the standard “hypertext transfer protocol” your web browser uses when communicating with websites.
+* **Input validation**: the proper testing of any input supplied by a user or application.
 * **Learner**: A user who select one language to learn.
+* **Request**: The message that the system send while communicating with server-side or client-side
 * **Semantic Search**: Finding exercises with keywords and tags, system will bring related exercises.
-
+* **Server-side**: The environment that runs scripts on a web server
 
 # **Requirements**
 
