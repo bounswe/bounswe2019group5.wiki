@@ -60,7 +60,7 @@
     * **1.1.4.2** Users shall be able to comment to annotations.
     * **1.1.4.3** Users shall be able to annotate images or texts.
 * **1.1.5 Chat**
-    * **1.1.5.1** Users shall be able to send chat requests to native speakers of a language they are learning.
+    * **1.1.5.1** Users shall be able to send chat requests to experts or native speakers of a language they are learning.
     * **1.1.5.2** Users shall see and accept requests.
     * **1.1.5.3** Users shall be able to chat with other users who accepted the chat request. 
 * **1.1.6 Tracking for progress**
