@@ -106,7 +106,7 @@
 	* **1.2.7.1** System should provide a tool for adding new learning materials.
 	* **1.2.7.2** System should provide a way to approval of new materials.
 		* **1.2.7.2.1** New material should be rated by experienced users.
- * **1.2.8 Apparency & Privacy Restrictions**
+ * **1.2.8 Apparency & Privacy**
 	* **1.2.8.1** System should maintain the privacy with restricting the user profiles from guest users.
 	* **1.2.8.2** System should restrict guest users from rating & commenting for the user profiles.
 
