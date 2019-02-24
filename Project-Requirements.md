@@ -96,15 +96,19 @@
 	* **1.2.1.1** System will supply materials for learners of different languages.
  * **1.2.4 Commenting and Rating**
 	* **1.2.4.1** System should provide an interface for users to comment or rate other users.
+	* **1.2.4.2** System should also keep these comments and evaluate overall ratings for the relevant user profiles
  * **1.2.5 Annotation**
 	* **1.2.5.1** System should support an annotation system so that the writing exercise can be annotated by both the learner and the experts.
  * **1.2.6 Communication System**
-	* **1.2.6.1** System should provide an interface for daily conversation between learner and expert.
-	* **1.2.6.2** System should provide an interface for chat with native speakers.
+	* **1.2.6.1** System should have the substructure and provide an interface for communication between learner and expert for writing exercises.
+	* **1.2.6.2** System should provide an interface for chat with native speakers	substructure.
  * **1.2.7 Adding New Learning Materials**
 	* **1.2.7.1** System should provide a tool for adding new learning materials.
 	* **1.2.7.2** System should provide a way to approval of new materials.
 		* **1.2.7.2.1** New material should be rated by experienced users.
+ * **1.2.8 Apparency & Privacy Restrictions**
+	* **1.2.8.1** System should maintain the privacy with restricting the user profiles from guest users.
+	* **1.2.8.2** System should restrict guest users from rating & commenting for the user profiles.
 
  
 </details>
