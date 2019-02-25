@@ -10,7 +10,6 @@
 8) **[Selamettin Dirik](https://github.com/slmttndrk)**
 9) **[Meltem Suiçmez](https://github.com/Melteos)**
 10) **[Abdullah Enes Öncü](https://github.com/abdullah-oncu-2015400237)**
-11) Kıvanç Ünal
 
 ## Plan
 
