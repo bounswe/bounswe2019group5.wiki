@@ -84,3 +84,6 @@ The issue has a PR attached to it which needs to be reviewed. Should receive rev
 **"Status: Revision Needed"**
 
 At least two people have seen issues in the PR that makes them uneasy. Submitter of PR needs to revise the PR related to the issue.
+
+
+![Status Diagram](https://github.com/bounswe/bounswe2019group5/blob/master/Status_diagram-2.png)
