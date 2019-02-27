@@ -2,7 +2,7 @@
 
 * Location: Cmpe Building B5
 * Date: 27 February 2019
-* Time: 18:00 - ??:??
+* Time: 18:00 - 20:00
 
 ### Attendees
 
