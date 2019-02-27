@@ -35,13 +35,26 @@
 * **2.13.** Discussing notifications(on Slack & other platforms).
 
 ## 3. Discussion
-* **3.1** 
-* **3.2** 
-* **3.3** 
-* **3.4** 
-* **3.5** 
-* **3.6** 
-* **3.7**
+* **3.1** The system will  let user know whether if her/his answer is correct or not after select an answer not the end of the exam 
+* **3.2** There will be four languages at our project : Turkish,English,German,Spanish.
+* **3.3** The user levels should be described clearly
+* **3.4** The scenarios that we apply for our application were discussed 
+* **3.5** Real person and real data will be used our scenarios
+* **3.6** Mockups will be created according to visualize our scenarios
+* **3.7**There are three scanerios.                                                                         
+    **3.7.1** First scanerio:
+    * Recommended expert users list                                                                                  
+    * S/he can show profile of an expert
+    * S/he has sent . Expert annotates it. Show annotation. It is finished                                   
+**3.7.2** Second scanerio:
+    * Login
+    * Select the language
+    * An exercise
+    * Result Page                                                                                           
+     **3.7.3** Third scanerio:
+     * On his profile click to match button
+     * Chat screen is opened
+     * User reports other user
 
 
 
@@ -49,10 +62,10 @@
 
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
-| **1.** |
-| **2.** | 
-| **3.** | 
-| **4.** |
-| **5.** | 
-| **6.** | 
+| **1.** |  Everyone |Requirements will be corrected according to the feedback|03.03.2019
+| **2.** | Enes,Hasan,Meriç Deşer,Selamettin Dirik|Scenario 1 will be designed|03.03.2019
+| **3.** | Abdullah Yıldız,Mert Bila, Meltem Suiçmez|Scenario 2 will be designed|03.03.2019
+| **4.** |Mahmut Uzunpostalcı,Furkan Kadıoğlu,Veli Can Ünal | Scenario 3 will be designed|03.03.2019
+| **5.** | Furkan Kadıoğlu | General report workflow will be designed | 03.03.2019
+| **6.** | Veli Can Ünal| Issue workflow will be designed|03.03.2019
 | **7.** | 
