@@ -63,7 +63,7 @@
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
 | **1.** |  Everyone |Requirements will be corrected according to the feedback|03.03.2019
-| **2.** | Enes,Hasan,Meriç Deşer,Selamettin Dirik|Scenario 1 will be designed|03.03.2019
+| **2.** | Enes Öncü,Hasan Öztürk,Meriç Deşer,Selamettin Dirik|Scenario 1 will be designed|03.03.2019
 | **3.** | Abdullah Yıldız,Mert Bila, Meltem Suiçmez|Scenario 2 will be designed|03.03.2019
 | **4.** |Mahmut Uzunpostalcı,Furkan Kadıoğlu,Veli Can Ünal | Scenario 3 will be designed|03.03.2019
 | **5.** | Furkan Kadıoğlu | General report workflow will be designed | 03.03.2019
