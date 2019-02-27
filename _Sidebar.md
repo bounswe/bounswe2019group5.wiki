@@ -20,7 +20,7 @@
 * [Meeting 1 (13.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(13.02.2019))
 * [Meeting 2 (20.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%232-(20.02.2019))
 * [💼Customer Meeting 1 (22.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Customer-Meeting-Notes-22.02.2019)
-https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%233-(27.02.2019)
+* [Meeting 3 (27.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%233-(27.02.2019))
 
 ### 📌Assignments
 * [Assignment 1](https://github.com/bounswe/bounswe2019group5/wiki/Research-Page)
