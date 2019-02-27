@@ -32,7 +32,7 @@
 * **2.10.** Noting about the situation of an asignee must have only one task at the inprogress state. If s/he finishes a task, s/he can proceed another one ofcourse but not two of them at the same time.It is very crucial for in progress state.
 * **2.11.** Discussing the purpose of 'add a task list - [ ] ' s usage.
 * **2.12.** Discussing the efficient work sharing throughout the week and all the division of work being determined in the meeting, so that we can proceed in an organized manner.
-* **2.11.** Discussing notifications(on Slack & other platforms).
+* **2.13.** Discussing notifications(on Slack & other platforms).
 
 ## 3. Discussion
 * **3.1** 
