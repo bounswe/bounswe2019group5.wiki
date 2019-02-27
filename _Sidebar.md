@@ -13,7 +13,7 @@
 * **[Meltem Suiçmez (Communicator)](https://github.com/bounswe/bounswe2019group5/wiki/Meltem-Suiçmez)**
 * **[Abdullah Enes Öncü](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Enes-ÖNCÜ)**
 
-### 💻 Project
+### 💻 [Project](https://github.com/bounswe/bounswe2019group5/wiki/Project)
 * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements)
 
 ### 📜Meeting Notes
