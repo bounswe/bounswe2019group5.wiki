@@ -68,4 +68,4 @@
 | **3.** | Abdullah Yıldız,Mert Bila, Meltem Suiçmez|Scenario 2 will be designed|02.03.2019 23.59
 | **4.** |Mahmut Uzunpostalcı,Furkan Kadıoğlu,Veli Can Ünal | Scenario 3 will be designed|02.03.2019 23.59
 | **5.** | Furkan Kadıoğlu | General report workflow will be designed | 02.03.2019 23.59
-| **6.** | Veli Can Ünal| Issue workflow will be designed|02.03.2019 23.59
+| **6.** | Furkan Kadıoğlu| Issue workflow will be designed|02.03.2019 23.59
