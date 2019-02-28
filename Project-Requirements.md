@@ -46,7 +46,7 @@
 * **1.1.1. Registration and Login**
     * **1.1.1.1.** Users shall be able to either create an account or continue as a guest user.
     * **1.1.1.2 Registered User**
-        * **1.1.1.2.1.** If users select creating an account, then they shall be able to sign up by providing necessary personal information.
+        * **1.1.1.2.1.** Users shall be able to sign up by providing an username, an e-mail, at least six character long password, their age and native language.
         * **1.1.1.2.2.** Users shall be able to login to the application by providing his/her username or email and password.
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1.** Guest users shall have limited access to content.
