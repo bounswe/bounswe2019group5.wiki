@@ -51,17 +51,17 @@
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1.** Guest users shall have limited access to content.
 * **1.1.2. Course Material**
-    * **1.1.2.1.** Users shall apply to any language he/she wants to learn.
-    * **1.1.2.2.** Users shall take the proficiency exam to attend a certain level.
-    * **1.1.2.3.** Users shall take listening, reading, grammar, vocabulary exercises.
-    * **1.1.2.4.** Users shall access the lower level contents.
+    * **1.1.2.1.** Users shall be able to apply to any language he/she wants to learn.
+    * **1.1.2.2.** Users shall be able to take the proficiency exam to attend a certain level.
+    * **1.1.2.3.** Users shall be able to take listening, reading, grammar, vocabulary exercises.
+    * **1.1.2.4.** Users shall be able to access the lower level contents.
     * **1.1.2.5.** Users shall be able to suggest new material for a language.
     * **1.1.2.6.** Experts shall review and approve suggested new materials to the system.
 * **1.1.3 Writing Assignment**
     * **1.1.3.1.** Users shall upload essays for writing exercises.
     * **1.1.3.2.** Users shall be able to select one user as an expert or see recommended experts who are provided by the application.
-    * **1.1.3.3.** Users shall take advice from experts.  
-    * **1.1.3.4.** Users shall communicate her/his expert via chat.
+    * **1.1.3.3.** Users shall be able to take advice from experts.  
+    * **1.1.3.4.** Users shall be able to communicate her/his expert via chat.
     * **1.1.3.5.** Experts shall be able to reject an essay request.
 * **1.1.4 Annotation in writing exercise**
     * **1.1.4.1** Users shall be able to annotate essays for writing exercise.
@@ -69,19 +69,19 @@
     * **1.1.4.3** Users shall be able to annotate images or texts.
 * **1.1.5 Chat**
     * **1.1.5.1** Users shall be able to send chat requests to experts or native speakers of a language they are learning.
-    * **1.1.5.2** Users shall see and accept requests.
+    * **1.1.5.2** Users shall be able to see and accept requests.
     * **1.1.5.3** Users shall be able to chat with other users who accepted the chat request. 
 * **1.1.6 Tracking for progress**
-    * **1.1.6.1** Users shall track progress and what she/he accomplished.
+    * **1.1.6.1** Users shall be able to track progress and what she/he accomplished.
     * **1.1.6.2** Users shall be able to see statistics about the ratio of completed exercises.
     * **1.1.6.3** Users shall be able to view average grade and achievements.
 * **1.1.7 Rating & Comment**
-    * **1.1.7.1** Users shall view one user's rates and comments about her/him for her/his languages.
+    * **1.1.7.1** Users shall be able to view one user's rates and comments about her/him for her/his languages.
     * **1.1.7.2** Users shall be able to vote users who they've chatted or sent an essay.
     * **1.1.7.3** Users shall be able to comment about users who they can chat or send an essay.
 * **1.1.8 Search**
-    * **1.1.8.1.** Users shall do the semantic search by using keywords.
-    * **1.1.8.2.** Users shall do the advanced search by using tags.
+    * **1.1.8.1.** Users shall be able to do the semantic search by using keywords.
+    * **1.1.8.2.** Users shall be able to do the advanced search by using tags.
     * **1.1.8.3.** Users shall be able to suggest tags and keywords.
     * **1.1.8.4.** Experts shall accept or reject suggested tags and keywords.
 * **1.1.9 Report Harassment**
