@@ -9,9 +9,12 @@
 
 ## Definitions
 * **Advanced Search**: Finds exercises with respect to exercises' type, topic, difficulty and scope.
+* **Annotation**: Explanatory content attached to an item.
+* **Approval**: Acceptance or Rejection of a material after evaluation by experts.
 * **Authorization**: Authorization is a security mechanism used to determine user/client privileges.
 * **Chat**: Communication with other users via texting on the platform in order to improve colloquial language.
 * **Client-side** : The environment that runs scripts on a browser.
+* **Comment**: A body of text about users or learning materials.
 * **Content Search**: Finding exercises with keywords and tags, system will bring only exact matches.
 * **Essay**: Writing assignment which is sent to experts.
 * **Expert**: A user who accept essays in one language to review.
@@ -22,6 +25,7 @@
 * **HTTPS**: The secure version of the standard “hypertext transfer protocol” your web browser uses when communicating with websites.
 * **Input validation**: the proper testing of any input supplied by a user or application.
 * **Learner**: A user who select one language to learn.
+* **Learning Material**: Every document or exam which helps to learn a language.
 * **Native Speaker**: User who registered his/her nation with the stated  language as the spoken language of that nation.
 * **Request**: The message that the system send while communicating with server-side or client-side.
 * **Semantic Search**: Finding exercises with keywords and tags, system will bring related exercises.
@@ -92,27 +96,21 @@
 <summary> <strong>1.2. System requirements</strong> </summary>
 
  * **1.2.1 Recommedentation**
-	* **1.2.1.1** System should provide a tool for recommend an expert to a learner.
-	* **1.2.1.2** System shall consider the rating of expert and learner when recommendation.
+	* **1.2.1.1** System shall provide recommendation to learners about experts.
  * **1.2.2 Search**
-	* **1.2.1.1** System shall search content with keywords and tags.
-	* **1.2.1.2** System should search with different search types:
-		* **1.2.1.2.1** Semantic search.
-		* **1.2.1.2.2** Content search.
+	* **1.2.1.1** The system shall provide a mechanism for searching a content semantically.
+	* **1.2.1.2** The system shall provide a mechanism for searching a content with exact matching.
  * **1.2.3 Education Language**
-	* **1.2.1.1** System shall supply materials for learners of different languages.
+	* **1.2.1.1** System shall supply materials for learners of Turkish, English, Deutsch.
  * **1.2.4 Commenting and Rating**
-	* **1.2.4.1** System should provide an interface for users to comment or rate other users.
-	* **1.2.4.2** System should also keep these comments and evaluate overall ratings for the relevant user profiles.
+	* **1.2.4.1** System should keep comments and votes mentioned in **1.1.7** and evaluate overall ratings for the relevant user profiles.
  * **1.2.5 Annotation**
 	* **1.2.5.1** System should support an annotation system so that the writing exercise can be annotated by both the learner and the experts.
  * **1.2.6 Communication System**
-	* **1.2.6.1** System should have the substructure and provide an interface for communication between learner and expert for writing exercises.
-	* **1.2.6.2** System should provide an interface for chat with native speakers	substructure and require expert permission.
+	* **1.2.6.1** System should provide an interface for communication between learner and expert for writing exercises.
+	* **1.2.6.2** System should provide an interface for chat with native speakers and it requires permission from both sides.
  * **1.2.7 Adding New Learning Materials**
-	* **1.2.7.1** System should provide a tool for adding new learning materials.
-	* **1.2.7.2** System should provide a way to approve to add new materials.
-		* **1.2.7.2.1** New material should be rated by experienced users.
+	* **1.2.7.1** System should redirect the materials suggested from users mentioned in **1.1.2.5** to experienced users in order to get approval about materials.
  * **1.2.8 Apparency & Privacy**
 	* **1.2.8.1** System should maintain the privacy by restricting the user profiles from guest users.
 	* **1.2.8.2** System should restrict guest users from rating & commenting for the user profiles.
