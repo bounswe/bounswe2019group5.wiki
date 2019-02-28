@@ -8,6 +8,7 @@
 # **Glossary**
 
 ## Definitions
+* **Admin**: A priviliged user who is responsible for providing secure environment for users.An admin has the ability to delete contents, ban users and arrange system contents.
 * **Advanced Search**: Finds exercises with respect to exercises' type, topic, difficulty and scope.
 * **Annotation**: Explanatory content attached to an item.
 * **Approval**: Acceptance or Rejection of a material after evaluation by experts.
@@ -26,6 +27,7 @@
 * **Input validation**: the proper testing of any input supplied by a user or application.
 * **Learner**: A user who select one language to learn.
 * **Learning Material**: Every document or exam which helps to learn a language.
+* **Level**: Borders used by system to rectrict users to reach contents.Users are attended to a certain level once they solve the proficiency exam.
 * **Native Speaker**: User who registered his/her nation with the stated  language as the spoken language of that nation.
 * **Request**: The message that the system send while communicating with server-side or client-side.
 * **Semantic Search**: Finding exercises with keywords and tags, system will bring related exercises.
@@ -50,7 +52,7 @@
         * **1.1.1.3.1.** Guest users shall have limited access to content.
 * **1.1.2. Course Material**
     * **1.1.2.1.** Users shall apply to any language he/she wants to learn.
-    * **1.1.2.2.** Users shall take the proficiency exam for farther levels.
+    * **1.1.2.2.** Users shall take the proficiency exam to attend a certain level.
     * **1.1.2.3.** Users shall take listening, reading, grammar, vocabulary exercises.
     * **1.1.2.4.** Users shall access the lower level contents.
     * **1.1.2.5.** Users shall be able to suggest new material for a language.
@@ -101,7 +103,7 @@
 	* **1.2.1.1** The system shall provide a mechanism for searching a content semantically.
 	* **1.2.1.2** The system shall provide a mechanism for searching a content with exact matching.
  * **1.2.3 Education Language**
-	* **1.2.1.1** System shall supply materials for learners of Turkish, English, Deutsch.
+	* **1.2.3.1** System shall supply materials for learners in Turkish, English, Spanish and German.
  * **1.2.4 Commenting and Rating**
 	* **1.2.4.1** System should keep comments and votes mentioned in **1.1.7** and evaluate overall ratings for the relevant user profiles.
  * **1.2.5 Annotation**
