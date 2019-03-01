@@ -132,10 +132,10 @@
 <details>
 <summary> <strong>2.1. Availability and Accessibility </strong> </summary>
 
-* **2.1.1.** The system should work on Android any web browsers except old versions of IE. 
-* **2.1.2.** The system should be accessible everytime.
+* **2.1.1.** The system should work on any web browsers except IE10 and older versions. 
+* **2.1.2.** The system should inform the user if the application is not able to provide a service.
 * **2.1.3.** If a failure happens, the problem should be fixed within 1 hour.
-* **2.1.4.** The application shall be provided for web and android platforms.
+* **2.1.4.** The application shall be provided for web, Android 4.3 and later versions.
 </details>
 </ul>
 
