@@ -26,3 +26,22 @@ Mert Maysallar is 28 years old man who was born in Bayburt. He doesn't have any 
 * He wants to be able to comment to annotations. (Project-Requirements 1.1.4.2)
 
 * He wants to be able to annotate texts. (Project-Requirements 1.1.4.3)
+
+
+
+
+## Acceptance Criteria
+
+* He wants to be able to send chat requests to experts or native speakers of a language they are learning. (Project-Requirements 1.1.5.1)
+
+* He wants to be able to see and accept requests. (Project-Requirements 1.1.5.2)
+
+* He wants to be able to chat with other users who accepted the chat request. (Project-Requirements 1.1.5.3)
+
+* He wants to be able to view one user's rates and comments about her/him for her/his languages. (Project-Requirements 1.1.7.1)
+
+* He wants to be able to vote users who they've chatted or sent an essay. (Project-Requirements 1.1.7.2)
+
+* He wants to be able to comment about users who they can chat or send an essay. (Project-Requirements 1.1.7.3)
+
+* He wants to be able to report one user who abuses. (Project-Requirements 1.1.9.1)
