@@ -29,7 +29,7 @@ Mert Maysallar is 28 years old man who was born in Bayburt. He doesn't have any 
 
 
 # Reporting User
-<img src="https://github.com/bounswe/bounswe2019group5/blob/master/Images/Mert%20Maysallar.jpg" height="200" width="220">
+<img src="https://github.com/bounswe/bounswe2019group5/blob/master/Images/APerry.png" height="200" width="220">
 
 ## Persona
 
