@@ -28,6 +28,18 @@ Mert Maysallar is 28 years old man who was born in Bayburt. He doesn't have any 
 * He wants to be able to annotate texts. (Project-Requirements 1.1.4.3)
 
 
+# Reporting User
+<img src="https://github.com/bounswe/bounswe2019group5/blob/master/Images/Mert%20Maysallar.jpg" height="200" width="220">
+
+## Persona
+
+Ahmet Günce has been employed in a manager role. He is 33 years old. After graduating from the university, he worked as a consultant. He passed the TOEFL exam with very good degree at early stage of his career. He  currently tries to prepare overall deployment plans of the projects in scope, planning deployment activities of IT projects, coordinating all related parties for necessary activities in plans. He works between 8a.m and 6p.m. In his free time, he searches and tries to understand tradition of other cultures. One day, he went to Wales and he realizes that his language skills  is not good as before. As soon as he came to the Istanbul, he is looking for  someone who can talking about some stuff in English. However, It is hard to arrange suitable time to meet someone and improve his language skills. Right now he is searching for a platform that he can chit-chat  with a native speaker.
+
+## User Stories
+
+* While he was working as a consultant, he passed the Toefl exam with good degree. At his young ages, he is very confident with his language skills.
+
+* As a user, he is adequately good at speaking English. He can read almost all topic but at his Europe trip he realizes that a rolling stone gathers no moss. He is looking for someone who can make practice with. 
 
 
 ## Acceptance Criteria
