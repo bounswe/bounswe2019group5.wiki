@@ -57,3 +57,22 @@ Ahmet Günce has been employed in a manager role. He is 33 years old. After grad
 * He wants to be able to comment about users who they can chat or send an essay. (Project-Requirements 1.1.7.3)
 
 * He wants to be able to report one user who abuses. (Project-Requirements 1.1.9.1)
+
+# Registered User 
+![](https://lh3.googleusercontent.com/kAFf1yAXniMJunivwhJEzXHCnJRiyxnh26DGpLS6yQR_DCXfMN-NELgtK-BQkdM17tUSCh1nVUHw952NTsRjiDscnixw6H3muk5DCAdyI5PJ2BzCpH9IhczvHPI336RgHIgWJjG2Y_eN2ny4bVYg2sw-IckhkLgmIiOOpOZu71Hhmm1ohXsBhlbATsmf6DQDc05eFUbJRKXI9qF7zAwbhARAmeO1mg6NTwmSzn1bobfs_duijg9vhOk1NZyEV40HCvR9q33H5xvMhA9VftjbyRMz4fO6zWHLjmwq_H9YfhQu9zTn6WZ4UVQPfX1QjEXoQQZsEetZR50aO4IIuVcA6spgzUttIaahD_npGD16abLdAXNsznPOehSPDBv6L2ZNpTcK8e3fvXtsINY1O7VAdQN80sw7jAsmLs6gKfVpobpjD6BgGLcxoBz4jWJaE4dUI2dduC2z3K0eJIl_9VYyrMGdpRR40aslCHURJ6b7drdexSCYrKvecJAsn5w-VB5ss72HyZjabrJzK06tlkSRKDdbltdYNAn2sTOw8hEwA3jQXvlwOjX8hobtv_8wHCq5kdv-wDs6CHNHAEHeI_kTkmcpBOSYjbCs8fjSLDwMXxBDRrbVItR4oNaJuxAxYrHjVN43kiwaL3Wf-CIm6Lw0j9sBB7hTx-c=w249-h202-no)
+## Persona
+
+Aliye Çiçekçi is a student at Bogazici University and studying Philosophy. She is 23 years old. She likes playing volleyball and theater.She is also very talented at acting. She actively takes part in her school’s theatre club and wants to improve her skills. Lately she received an acceptance into master’s degree from the University of Córdoba in Spain and she will be studying Dramaturgy and Writing for Performance. She wants to learn Spanish in order to take stage on local theatre studios. Thus, Aliye needed a platform to practice her Spanish and she's been using Happy5 for a month.
+
+## User Stories
+
+* As a user, she wants to improve her Spanish.
+* Aliye was curious about Spain since childhood, she loved the Spanish dances and songs. But she didn't like the bullfighting, felt sorry all along . Now, she wants to write a paper on barbarous event of Spain.
+
+## Acceptance Criteria
+
+* She wants to have Spanish penpals to adapt to the Spanish culture and learn more on the everyday life.  (Project-Requirements 1.1.5.3)
+
+* She wants to view her statistics and progress on her profile. (Project-Requirements 1.1.6)
+
+* She wants to add some fresh materials to platform mainly about theatrical studies and psychological studies. ( Project-Requirements 1.1.2.5)
