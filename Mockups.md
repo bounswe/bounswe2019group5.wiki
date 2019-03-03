@@ -16,3 +16,9 @@
 * John Doe sends inappropriate message and user reports him.
 
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/chat_report/3_report_page.png)
+
+# Scenario Writing Exercise & Annotation
+* After his trainings on vocabulary, grammer and reading, Mert wants to do some exercises on writing. He enters the section of Writing Exercise and looking for an expert to review his writing portfolio
+* He has no idea to whom he can send his writing portfolio  to be review, so he benefits from the application feature: "Recommended Users"
+* Recommended Users section contains users who have previous experience on reviewing essays. Their experience is determined by previous reviews and ratings voted by the users. This section also contains "Areas of Interests" field for each recommended user.
+![Writing Mockup Recommended User Part](https://i.hizliresim.com/DYqWNZ.png)
