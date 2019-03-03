@@ -59,7 +59,7 @@ Ahmet Günce has been employed in a manager role. He is 33 years old. After grad
 * He wants to be able to report one user who abuses. (Project-Requirements 1.1.9.1)
 
 # Registered User 
-![](https://lh3.googleusercontent.com/kAFf1yAXniMJunivwhJEzXHCnJRiyxnh26DGpLS6yQR_DCXfMN-NELgtK-BQkdM17tUSCh1nVUHw952NTsRjiDscnixw6H3muk5DCAdyI5PJ2BzCpH9IhczvHPI336RgHIgWJjG2Y_eN2ny4bVYg2sw-IckhkLgmIiOOpOZu71Hhmm1ohXsBhlbATsmf6DQDc05eFUbJRKXI9qF7zAwbhARAmeO1mg6NTwmSzn1bobfs_duijg9vhOk1NZyEV40HCvR9q33H5xvMhA9VftjbyRMz4fO6zWHLjmwq_H9YfhQu9zTn6WZ4UVQPfX1QjEXoQQZsEetZR50aO4IIuVcA6spgzUttIaahD_npGD16abLdAXNsznPOehSPDBv6L2ZNpTcK8e3fvXtsINY1O7VAdQN80sw7jAsmLs6gKfVpobpjD6BgGLcxoBz4jWJaE4dUI2dduC2z3K0eJIl_9VYyrMGdpRR40aslCHURJ6b7drdexSCYrKvecJAsn5w-VB5ss72HyZjabrJzK06tlkSRKDdbltdYNAn2sTOw8hEwA3jQXvlwOjX8hobtv_8wHCq5kdv-wDs6CHNHAEHeI_kTkmcpBOSYjbCs8fjSLDwMXxBDRrbVItR4oNaJuxAxYrHjVN43kiwaL3Wf-CIm6Lw0j9sBB7hTx-c=w249-h202-no)
+![](https://biyografi.kim/wp-content/uploads/2018/09/la-casa-de-papel-nairobi-alba-flores-kimdir.png)
 ## Persona
 
 Aliye Çiçekçi is a student at Bogazici University and studying Philosophy. She is 23 years old. She likes playing volleyball and theater.She is also very talented at acting. She actively takes part in her school’s theatre club and wants to improve her skills. Lately she received an acceptance into master’s degree from the University of Córdoba in Spain and she will be studying Dramaturgy and Writing for Performance. She wants to learn Spanish in order to take stage on local theatre studios. Thus, Aliye needed a platform to practice her Spanish and she's been using Happy5 for a month.
