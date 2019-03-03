@@ -158,6 +158,9 @@
 
 * **2.3.1.**  W3C Web Annotation Data Model shall be used for writing exercises which are annotated by learners and experts.
 
+* **2.3.2.**  Implementation of this system will follow the standards introduced by the World
+Wide Web Consortium (W3C).
+
  
 </details>
 </ul>
