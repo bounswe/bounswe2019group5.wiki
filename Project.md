@@ -85,3 +85,8 @@ References
 </ul>
 
 ### * [Requirements Page](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements)
+
+### * [User Stories](https://github.com/bounswe/bounswe2019group5/wiki/User-Stories)
+
+### * [Mockups](https://github.com/bounswe/bounswe2019group5/wiki/Mockups)
+
