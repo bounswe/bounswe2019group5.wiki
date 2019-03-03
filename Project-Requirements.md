@@ -65,7 +65,7 @@
     * **1.1.3.2.** Users shall be able to select one user as an expert or see recommended experts who are provided by the application.
     * **1.1.3.3.** Users shall be able to take advice from experts.  
     * **1.1.3.4.** Users shall be able to communicate her/his expert via chat.
-    * **1.1.3.5.** Experts shall be able to reject an essay request.
+    * **1.1.3.5.** Users shall be able to reject an essay request.
 * **1.1.4 Annotation in writing exercise**
     * **1.1.4.1** Users shall be able to annotate essays for writing exercise.
     * **1.1.4.2** Users shall be able to comment to annotations.
