@@ -28,4 +28,10 @@
 ![Tom Hanks profile](https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/writing_mockup/MockUp2.png)
 * Mert reads the comments about him and sees nothing criminal about Tom Hanks.
 * He finds Selamettin and Furkan's comments satisfactory to send his essay to Tom.
-* And sends his writing by clicking "Send Your Writin Portfolio" button
+* And sends his writing by clicking "Send Your Writing Portfolio" button
+![Writing Reviewed- Annotation](https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/writing_mockup/MockUp3.png)
+* After he sent his writing portfolio, he gets a quick return by experienced exper Tom Hanks.
+* Mert is able to see his mistakes annotated by Tom, edit by Annotation tools on the left.
+* Tom has commented about his mistakes. He can click the marked sentences, pointers to see where he has made a mistake.
+* He can also read the comments from the section on the right of the page under Tom's Profile details.
+* Since there may be different questions Mert wants to ask, he can benefit from the chat box at the bottom of the page.
