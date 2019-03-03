@@ -16,6 +16,7 @@
 * **Chat**: Communication with other users via texting on the platform in order to improve colloquial language.
 * **Client-side** : The environment that runs scripts on a browser.
 * **Comment**: A body of text about users or learning materials.
+* **Content**: Each of reachable course material.
 * **Content Search**: Finding exercises with keywords and tags, system will bring only exact matches.
 * **Essay**: Writing assignment which is sent to experts.
 * **Expert**: A user who accept essays in one language to review.
@@ -29,9 +30,11 @@
 * **Learning Material**: Every document or exam which helps to learn a language.
 * **Level**: Borders used by system to rectrict users to reach contents.Users are attended to a certain level once they solve the proficiency exam.
 * **Native Speaker**: User who registered his/her nation with the stated  language as the spoken language of that nation.
+* **Proficiency Exam**: Exam containing Vocabulary, Grammer, Reading, Listening sections to determine a user's degree of knowledge in the relevant language. It is done to place students in appropriate degrees
 * **Request**: The message that the system send while communicating with server-side or client-side.
 * **Semantic Search**: Finding exercises with keywords and tags, system will bring related exercises.
 * **Server-side**: The environment that runs scripts on a web server.
+* **Tag**: Keyword or term assigned to a piece of information. Used in categorization of topics existing in the course material.
 
 ***
 
