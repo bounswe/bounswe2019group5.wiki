@@ -1,4 +1,4 @@
-# Scenario Chat and Report 
+# Scenario 1: Chat and Report 
 * User enters to the app and searches for users to chat with. He chooses John Doe and enters to his profile.
 
 * User can see John Doe's rating and comments about him. He can see his native language next to his rating. User also can see his other languages.
@@ -17,7 +17,33 @@
 
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/chat_report/3_report_page.png)
 
-# Scenario Writing Exercise & Annotation
+# Scenario 2: Doing Exercise & Viewing Stats
+
+1. Aliye logs in to Happy5 by typing her email address and password.
+
+![Login Page](https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/exercise&statistics/1%20.png?raw=true)
+
+2. She sees vocabulary exercises to choose from and she chooses the transportation subject.
+
+![Vocabulary Exercises Page](https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/exercise%26statistics/2%20(mert).png)
+
+3. As she marks each question, she gets to see each questions’ result right away. She makes a mistake on Question5 and sees the correct answer.
+
+![Exercise-Question Page](https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/exercise&statistics/3%20(mert).png?raw=true)
+
+4. She finishes her exercise and the result page of the exercise opens up. In this page she gets to see how well she’s done and learn more about the wrong questions. 
+
+5. She looks at her wrong answer and learns and understands the true answer.
+
+![Exercise Result Page](https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/exercise&statistics/4%20(abdullah).png?raw=true)
+
+6. She clicks “My Stats” button to go to her statistics page to review her overall performance so far.
+
+7. She views her current progress in her current level(Rookie). She can also view her progress in each category and she views her vocabulary progress. She sees her overall and vocabulary grades, how many exercises and questions she has solved and her achievements from the lower levels.
+
+![Statistics Page]( https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/exercise&statistics/5(meltem).png?raw=true)
+
+# Scenario 3: Writing Exercise & Annotation
 * After his trainings on vocabulary, grammer and reading, Mert wants to do some exercises on writing. He enters the section of Writing Exercise and looking for an expert to review his writing portfolio
 * He has no idea to whom he can send his writing portfolio  to be review, so he benefits from the application feature: "Recommended Users"
 * Recommended Users section contains users who have previous experience on reviewing essays. Their experience is determined by previous reviews and ratings voted by the users. This section also contains "Areas of Interests" field for each recommended user.
