@@ -1,6 +1,6 @@
 # Scenario 1: Writing Exercise & Annotation
-1. After his trainings on vocabulary, grammer and reading, Mert wants to do some exercises on writing. He enters the section of Writing Exercise and looking for an expert to review his writing portfolio
-  * He has no idea to whom he can send his writing portfolio  to be review, so he benefits from the application feature: "Recommended Users"
+1. After his trainings on vocabulary, grammar and reading, Mert wants to do some exercises on writing. He enters the section of Writing Exercise and looking for an expert to review his writing portfolio
+  * He has no idea to whom he can send his writing portfolio  to be reviewed, so he benefits from the application feature: "Recommended Users"
   * Recommended Users section contains users who have previous experience on reviewing essays. Their experience is determined by previous reviews and ratings voted by the users. This section also contains "Areas of Interests" field for each recommended user.
 ![recommended users](https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/writing_mockup/coloured_1.png)
 2. Mert sees Tom Hanks at the top of the list of Recommended Users. 4.7/5 is a good rating point especially "Out of 300 ratings" considered.
@@ -11,7 +11,7 @@
   *  He finds Selamettin and Furkan's comments satisfactory to send his essay to Tom.
   *  And sends his writing by clicking "Send Your Writing Portfolio" button
 ![Writing Reviewed- Annotation](https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/writing_mockup/coloured_3.png)
-4. After he sent his writing portfolio, he gets a quick return by experienced exper Tom Hanks.
+4. After he sent his writing portfolio, he gets a quick return by experienced expert Tom Hanks.
   * Mert is able to see his mistakes annotated by Tom, edit by Annotation tools on the left.
 5. Tom has commented about his mistakes. He can click the marked sentences, pointers to see where he has made a mistake.
 *  He can also read the comments from the section on the right of the page under Tom's Profile details.
