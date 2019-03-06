@@ -30,14 +30,14 @@
 * **2.8.** Emphasizing and reminding the right usage of labels.
 
 ## 3. Discussion
-* **3.1** 
-* **3.2** 
-* **3.3** 
-* **3.4** 
-* **3.5** 
+* **3.1** Use case scenarios and class diagrams are of previous groups are overviewed. We will determine how we distribute jobs to every member.
+* **3.2** We talked about which technologies will be used for our project. Options are nodejs, django, and java spring for backend; kotlin, java for android; React.js, Angular.js, Vue.js, and TypeScript for frontend. We will search which languages are most suitable for us.
+* **3.3** Type labels are enough for now. We don't need to change them, maybe after pure documentation session.
+* **3.4** Sequence diagrams are overviewed but sequence diagrams' details are postponed to next week meeting.
+* **3.5** We will be careful for reviewing others' documentation especially commit messages.
 
 ## 4. Actions
 
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
-| **1.** |  
+| **1.** | Enes, Furkan, Hasan | Starting work of use case diagrams and class diagrams| 07.03.2019 at 11 am |
