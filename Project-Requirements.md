@@ -53,6 +53,9 @@
         * **1.1.1.2.2.** Users shall be able to login to the application by providing his/her username or email and password.
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1.** Guest users shall have limited access to content.
+    * **1.1.1.4 Admin User**
+        * **1.1.1.4.1.** Admin users shall login from a different panel than other users.
+        * **1.1.1.4.2.** Admin users shall be able to delete content, ban users and arrange contents.
 * **1.1.2. Course Material**
     * **1.1.2.1.** Users shall be able to apply to any language he/she wants to learn.
     * **1.1.2.2.** Users shall be able to take the proficiency exam to attend a certain level.
