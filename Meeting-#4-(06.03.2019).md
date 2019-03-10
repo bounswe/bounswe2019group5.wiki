@@ -27,6 +27,7 @@
 * **2.5.** Emphasizing the importance of using commit messages.
 * **2.6.** Discussing type labels and what to add to enrich them.
 * **2.7.** Emphasizing and reminding the right usage of labels.
+* **2.8.** Discussing about the technologies we are going to use in our project.
 
 ## 3. Discussion
 * **3.1** Use case diagrams, class diagrams and sequence diagrams of previous groups 5 and 7 were examined. We will determine how we distribute jobs to every member in the next 2 days. We talked about the properties of these figures. We decided to specify registered and guest user properties in the use case diagrams and we agreed we will do them according to our user requirements.
