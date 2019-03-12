@@ -44,5 +44,5 @@
 | :------: | :-: | :--: | :------: |
 | **1.** | Enes, Furkan, Hasan | Starting working on use case diagrams and class diagrams | 07.03.2019 at 11 am |
 | **2.** | Everyone(Subgroup assignments later) | Finishing use case diagram | 09.03.2019, midnight |
-| **3.** | Everyone(Subgroup assignments later)| Finishing class diagram | 19.03.2019, midnight |
+| **3.** | Everyone(Subgroup assignments later)| Finishing class diagram | 12.03.2019, midnight |
 | **4.** | Everyone | Doing research on technologies to use at our project(@3.2) | 09.03.2019, midnight |
