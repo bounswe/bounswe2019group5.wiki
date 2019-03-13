@@ -18,7 +18,11 @@
 6. Since there may be different questions Mert wants to ask, he can benefit from the chat box at the bottom of the page.
 
 # Scenario 2: Doing Exercise & Viewing Stats
+### Preconditions:
+1. Aliye is a registered user.
+2. Aliye has used the application for a month. She's achieved levels "starter" and "learner".
 
+### Scenario Flow:
 1. Aliye logs in to Happy5 by typing her email address and password.
 
 ![Login Page](https://github.com/bounswe/bounswe2019group5/blob/master/mockup_images/exercise&statistics/1%20.png?raw=true)
