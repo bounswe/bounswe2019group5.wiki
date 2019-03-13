@@ -50,8 +50,6 @@ Ahmet Günce has been employed in a manager role. He is 33 years old. After grad
 
 * He wants to be able to chat with other users who accepted the chat request. (Project-Requirements 1.1.5.3)
 
-* He wants to be able to view one user's rates and comments about her/him for her/his languages. (Project-Requirements 1.1.7.1)
-
 * He wants to be able to vote users who they've chatted or sent an essay. (Project-Requirements 1.1.7.2)
 
 * He wants to be able to comment about users who they can chat or send an essay. (Project-Requirements 1.1.7.3)
