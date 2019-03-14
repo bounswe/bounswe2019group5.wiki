@@ -45,10 +45,10 @@ Divions are made and represented in the actions. All groups will meet and do the
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
 | **1.** | Enes, Furkan, Hasan | Working on class diagram | 14.03.19 13.00 |
-| **2.** | Mert, Meltem | Working on sequence diagram(Rating) | 15.03.19 14.00 |
+| **2.** | Mert, Abdullah, Selamettin | Working on sequence diagram(Writing) | 14.03.19 15.00 |
 | **3.** | Abdullah, Enes | Working on sequence diagram(Chat) | 15.03.19 13.00 |
 | **4.** | Mahmut, Veli | Working on sequence diagram(Search) | 16.03.19 21.00 |
 | **5.** | Meriç, Furkan | Working on sequence diagram(Solve exercise) | 15.03.19 13.00 |
 | **6.** | Meltem, Mahmut, Veli | Working on sequence diagram(Report) | 16.03.19 19.00 |
-| **7.** | Mert, Meltem | Working on sequence diagram(View Profile&Rate) | 15.03.19 14.00 |
+| **7.** | Mert, Meltem | Working on sequence diagram(View Profile&Rate) | 15.03.19 12.00 |
 | **8.** | Meriç | Updating Requirements | 16.03.19 midnight |
