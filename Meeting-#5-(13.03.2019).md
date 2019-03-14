@@ -50,5 +50,5 @@ Divions are made and represented in the actions. All groups will meet and do the
 | **4.** | Mahmut, Veli | Working on sequence diagram(Search) | 16.03.19 21.00 |
 | **5.** | Meriç, Furkan | Working on sequence diagram(Solve exercise) | 15.03.19 13.00 |
 | **6.** | Meltem, Mahmut, Veli | Working on sequence diagram(Report) | 16.03.19 19.00 |
-| **7.** | Abdullah, Enes | Working on sequence diagram(View Profile&Rate) | 14.03.19 13.00 |
+| **7.** | Mert, Meltem | Working on sequence diagram(View Profile&Rate) | 15.03.19 14.00 |
 | **8.** | Meriç | Updating Requirements | 16.03.19 midnight |
