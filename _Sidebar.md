@@ -18,6 +18,7 @@
 * [User Stories](https://github.com/bounswe/bounswe2019group5/wiki/User-Stories)
 * [Mockups](https://github.com/bounswe/bounswe2019group5/wiki/Mockups)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Use-Case-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/Sequence-Diagrams)
 
 ### 📜Meeting Notes
 * [Meeting 1 (13.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(13.02.2019))
