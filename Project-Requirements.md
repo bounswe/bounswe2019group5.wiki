@@ -52,7 +52,7 @@
         * **1.1.1.2.1.** Users shall be able to sign up by providing an username, an e-mail, at least six character long password, their age and native language.
         * **1.1.1.2.2.** Users shall be able to login to the application by providing his/her username or email and password.
     * **1.1.1.3 Guest User**
-        * **1.1.1.3.1.** Guest users shall have limited access to content.
+        * **1.1.1.3.1.** Guest users shall have limited access to content.(Only first exercises of exercise types)
     * **1.1.1.4 Admin User**
         * **1.1.1.4.1.** Admin users shall login from a different panel than other users.
         * **1.1.1.4.2.** Admin users shall be able to delete content, ban users and arrange contents.
@@ -63,6 +63,7 @@
     * **1.1.2.4.** Users shall be able to access the lower level contents.
     * **1.1.2.5.** Users shall be able to suggest new material for a language.
     * **1.1.2.6.** Experts shall review and approve suggested new materials to the system.
+    * **1.1.2.7.** Users shall be able to see the answers after each question is answered.
 * **1.1.3 Writing Assignment**
     * **1.1.3.1.** Users shall upload essays for writing exercises.
     * **1.1.3.2.** Users shall be able to select one user as an expert or see recommended experts who are provided by the application.
@@ -81,6 +82,7 @@
     * **1.1.6.1** Users shall be able to track progress and what she/he accomplished.
     * **1.1.6.2** Users shall be able to see statistics about the ratio of completed exercises.
     * **1.1.6.3** Users shall be able to view average grade and achievements.
+    * **1.1.6.4** Users shall be able to see the other exercises that he/she will be able to join.
 * **1.1.7 Rating & Comment**
     * **1.1.7.1** Users shall be able to view one user's rates and comments about her/him for her/his languages.
     * **1.1.7.2** Users shall be able to vote users who they've chatted or sent an essay.
