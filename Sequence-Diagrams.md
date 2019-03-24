@@ -1,5 +1,5 @@
 ### 1. Exercise
-![Exercise Sequence Diagram](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/exerciseSequnceDiagram.png)
+![Exercise Sequence Diagram](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/exerciseSequenceDiagram.png)
 
 ### 2. Rating
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Rating%20Sequence%20Diagram.png?raw=true)
