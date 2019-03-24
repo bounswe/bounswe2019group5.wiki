@@ -9,7 +9,7 @@
 
 
 ### 4. Searching
-![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Sequence%20Diagram-Search.png)
+![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Web%20Sequence%20Diagram-Search-2.png)
 
 
 ### 5. User Reporting Another User
