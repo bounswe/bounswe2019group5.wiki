@@ -12,10 +12,15 @@
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Sequence%20Diagram-Search.png)
 
 
-### 5. Reporting
-![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Sequence%20Diagram-Report.png)
+### 5. User Reporting Another User
+![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/User%20Reporting%20Another%20User%20In%20Chat.png)
 
-### 6. Writing
+
+### 6. Admin Closing Reports
+![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Admin%20Report.png)
+
+
+### 7. Writing
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Sequence%20Writing.png)
 
 
