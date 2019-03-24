@@ -8,19 +8,25 @@
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Chat%20Diagram.svg)
 
 
-### 4. Searching
-![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Web%20Sequence%20Diagram-Search-2.png)
+### 4. Semantic Search
+![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Semantic%20Search%20Sequence%20Diagram.png)
+
+### 5. Advanced Search
+![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Advanced%20Search%20Sequence%20Diagram.png)
+
+### 6. Profile Search
+![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Prof%C4%B1le%20search%20diagram.png)
 
 
-### 5. User Reporting Another User
+### 7. User Reporting Another User
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/User%20Reporting%20Another%20User%20In%20Chat.png)
 
 
-### 6. Admin Closing Reports
+### 8. Admin Closing Reports
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Admin%20Report.png)
 
 
-### 7. Writing
+### 9. Writing
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Sequence%20Writing.png)
 
 
