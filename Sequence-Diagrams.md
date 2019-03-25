@@ -21,12 +21,14 @@
 ### 7. User Reporting Another User
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/User%20Reporting%20Another%20User%20In%20Chat.png)
 
+### 8. User Reporting Another User From Writing Channel
+![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Report-Writing%20Sequence%20Diagram.png)
 
-### 8. Admin Closing Reports
+### 9. Admin Closing Reports
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Admin%20Report.png)
 
 
-### 9. Writing
+### 10. Writing
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Sequence%20Writing.png)
 
 
