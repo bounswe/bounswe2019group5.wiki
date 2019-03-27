@@ -17,7 +17,6 @@
 * Meltem Suiçmez
 * Abdullah Enes Öncü
 
-
 ## 2. Agenda
 * **2.1.** Talking about what each of us done past weeks and what is left to do. Looking at;
 * **2.2.** Talking about what each of us done past weeks and what is left to do. Looking at;
@@ -38,7 +37,7 @@
         2. List and status of deliverables
         3. Evaluation of the status of deliverables and its impact on your project plan
         4. A summary of work done by each team member (in tabular format)
-
+* **2.4.** Taking a group photo for our home page:)
 
 ## 3. Discussion
 * **3.1.** 
@@ -60,6 +59,7 @@
         2. 
         3.
         4.
+
 
 ## 4. Actions
 
