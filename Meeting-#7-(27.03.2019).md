@@ -1,22 +1,17 @@
 ## 1. Details
 
+* This is the meeting of 'Milestone Report Week'
 * Location: Cmpe Building B5
 * Date: 27 March 2019
 * Time: 18:00 - 19:30
 
 ### Attendees
 
-* Ali Meriç Deşer
-* Yusuf Mert Bila
-* Furkan Kadıoğlu
-* Veli Can Ünal
-* Mahmut Uzunpostalcı
-* Hasan Öztürk
-* Abdullah Yıldız
-* Selamettin Dirik
-* Meltem Suiçmez
-* Abdullah Enes Öncü
-
+| |  | | | |
+| :------: | :-: | :--: | :------: | :------: |
+| 1.  Ali Meriç Deşer | 2. Yusuf Mert Bila | 3. Furkan Kadıoğlu | 4. Veli Can Ünal | 5. Hasan Öztürk |
+| 6. Abdullah Yıldız | 7. Selamettin Dirik | 8. Meltem Suiçmez | 9. Abdullah Enes Öncü | 10. Mahmut Uzunpostalcı |
+ 
 ## 2. Agenda
 * **2.1.** Talking about what each of us done past weeks and what is left to do. Looking at;
 * **2.2.** Talking about what each of us done past weeks and what is left to do. Looking at;
@@ -40,27 +35,14 @@
 * **2.4.** Taking a group photo for our home page:)
 
 ## 3. Discussion
-* **3.1.**
-* **3.2.** 
-   1.  
-   2. 
-   3. 
-   4. 
-   5. 
-* **3.3.** 
-    * **3.3.1.** 
-        1. We decided to assign review tasks to a different person as an issue.
-            1. 
-            2. Everybody will review their issues and provide necessary description.
-        2. 
-        3.
-    * **3.3.2.** 
-        1. 
-        2. 
-        3.
-        4. Everybody will send their summary to Furkan via Slack.
-        5.
-
+* **3.1.** We talked about how the exam on Wednesday next week will be affecting our meeting. We did not figure out a solution yet.
+* **3.2.** We are all aware that all we need to finish all the needed revisions on our design. After finishing every work(requirements, mockups, diagrams) will again be reviewed to conclude that we are fully finished. The assignees to these jobs are detailed in Actions.
+* **3.3.** Mahmut will look at old issues and make them more descriptive and add the right labels to them. Everyone will be careful to give clear description and add useful links when they open a new issue.
+* **3.4.** We were confused about how we will deliver this report, whether open a page on wiki or create a pdf and send it to the instructor. We looked at an example Milestone Report from the previous group5 at https://github.com/bounswe/bounswe2018group5/blob/master/plan/cmpe-352-report.pdf . We concluded that we will write all our report and also put our requirements, mockups, diagrams to the pdf. Furkan took this job to integrate all material onto the pdf. 
+        1. Executive Summary and list of status of deliverables will be done by Mert and Veli on saturday.
+        2. Evaluation of the status of deliverables and its impact on your project plan will be done by Hasan and Meltem.
+        3. Everybody will send their summary to Furkan via Slack so that he can integrate those on the pdf.
+* **3.5.** We postponed taking a group picture to another meeting because some of us had a hurry.
 
 ## 4. Actions
 
