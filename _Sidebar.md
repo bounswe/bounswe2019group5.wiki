@@ -36,4 +36,4 @@
 * [Assignment 1(Liked repos)](https://github.com/bounswe/bounswe2019group5/wiki/Research-Page)
 * [Label Philosophy](https://github.com/bounswe/bounswe2019group5/wiki/Label-Philosophy)
 
-### 📞[Team Communication Plan](https://github.com/bounswe/bounswe2019group5/wiki/Communication-Plan)
+### 📞[Communication Plan](https://github.com/bounswe/bounswe2019group5/wiki/Communication-Plan)
