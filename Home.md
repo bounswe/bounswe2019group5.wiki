@@ -1,7 +1,21 @@
-# Welcome to the bounswe2019group5 wiki!
+![logo](https://github.com/bounswe/bounswe2019group5/blob/master/Images/logo.jpeg)
+
+# Welcome to the Bonibon's wiki!
 We are Group 5 of Boğaziçi University SWE 2019 and we are making a Language Learning Platform for CmpE 352-451 courses.
 For more information about our project, check out our [project page!](https://github.com/bounswe/bounswe2019group5/wiki/Project)
 
+***
+### 📰Project
+* [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements)
+* [Mockups](https://github.com/bounswe/bounswe2019group5/wiki/Mockups) and related [User Stories](https://github.com/bounswe/bounswe2019group5/wiki/User-Stories).
+* Diagrams
+  * [Use Case Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Use-Case-Diagram)
+  * [Class Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Class-Diagram)
+  * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/Sequence-Diagrams)
+* [Milestone I Report](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M1_Group5.pdf)
+
+
+***
 ### 📣Group Members
 [![Ali Meriç Deşer](https://avatars2.githubusercontent.com/u/32370455?s=460&v=4)](https://github.com/bounswe/bounswe2019group5/wiki/Ali-Meri%C3%A7-De%C5%9Fer) | [![Yusuf Mert Bila](https://avatars0.githubusercontent.com/u/32482872?s=460&v=4)](https://github.com/bounswe/bounswe2019group5/wiki/Yusuf-Mert-Bila) | [![Furkan Kadıoğlu](https://avatars1.githubusercontent.com/u/32355872?s=460&v=4)](https://github.com/bounswe/bounswe2019group5/wiki/Furkan-Kad%C4%B1o%C4%9Flu) | [![Veli Can Ünal](https://avatars2.githubusercontent.com/u/15251670?s=460&v=4)](https://github.com/bounswe/bounswe2019group5/wiki/Veli-Can-%C3%9CNAL) | [![Mahmut Uzunpostalcı](https://avatars0.githubusercontent.com/u/32355922?s=460&v=4)](https://github.com/bounswe/bounswe2019group5/wiki/Mahmut-Uzunpostalc%C4%B1) |  
 |---|---|---|---|---|
