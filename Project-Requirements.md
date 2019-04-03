@@ -19,7 +19,7 @@
 * **Content**: Each of reachable course material.
 * **Content Search**: Finding exercises with keywords and tags, system will bring only exact matches.
 * **Essay**: Writing assignment which is sent to experts.
-* **Expert**: A user who accept essays in one language to review and approves if suggedted materials are appropriate for platform.
+* **Expert**: A user who accept essays in one language to review and approves if suggested materials are appropriate for platform.
 * **GDPR**:General Data Protection Regulation  is to better protect the personal data of European Union data subjects.
 * **Guest**: A person who is not registered.
 * **Header injection**: A general class of web application security vulnerability which occurs when Hypertext Transfer Protocol (HTTP) headers are dynamically generated based on user input.
