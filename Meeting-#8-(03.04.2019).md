@@ -22,7 +22,7 @@
 ## 3. Discussion
 * **3.1.** How project planning will be done is talked. [ProjectLibre](https://www.projectlibre.com/) will be used. 😕
 * **3.2.** We talked about how hard the exam was 😠
-* **3.3.** We felt sorry for our customer's obligatory leave 😢 
+* **3.3.** We felt sorry for our customer's obligatory leave 😢 [Return of the King](https://www.timeanddate.com/countdown/to?iso=20190429T09&p0=5193&msg=Cihatin+Askerden+D%C3%B6n%C3%BC%C5%9F%C3%BC&font=slab)
 * **3.4.** Completed open issues must be reviewed, revised quickly.
 * **3.5.** After review and revision, reviewer should let the assignee know about revision.
 
