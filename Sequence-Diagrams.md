@@ -15,7 +15,7 @@
 ![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Advanced%20Search%20Sequence%20Diagram.png)
 
 ### 6. Profile Search
-![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Web%20Sequence%20Diagram-Search-2.png)
+![](https://github.com/bounswe/bounswe2019group5/blob/master/diagrams/sequence%20diagrams/Profile%20Search%20Sequence%20Diagram-2.png)
 
 
 ### 7. User Reporting Another User
