@@ -27,5 +27,5 @@ For more information about our project, check out our [project page!](https://gi
 |[Hasan Öztürk](https://github.com/bounswe/bounswe2019group5/wiki/Hasan-%C3%96zt%C3%BCrk) | [Abdullah Yıldız](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Y%C4%B1ld%C4%B1z) | [Selamettin Dirik](https://github.com/bounswe/bounswe2019group5/wiki/Selamettin-Dirik) | [Abdullah Enes Öncü](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Enes-%C3%96NC%C3%9C) | [Meltem Suiçmez](https://github.com/bounswe/bounswe2019group5/wiki/Meltem-Sui%C3%A7mez) |
 
 ### 📜Latest Meeting Notes
--[Meeting #8 (03.04.2019)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%238-(03.04.2019)))
+-[Meeting #9 (10.04.2019)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%239-(10.04.2019))
 ### 📞[Communication Plan](https://github.com/bounswe/bounswe2019group5/wiki/Communication-Plan)
