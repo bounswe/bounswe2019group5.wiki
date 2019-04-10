@@ -34,7 +34,7 @@
 * [Meeting 6 (21.03.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%236-(21.03.2019))
 * [Meeting 7 (27.03.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%237-(27.03.2019))
 * [Meeting 8 (03.04.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%238-(03.04.2019))
-
+* [Meeting 9 (10.04.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%239-(10.04.2019))
 
 
 ### 📌Research
