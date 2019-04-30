@@ -17,7 +17,7 @@
 
 ## 3. Discussion
 * **3.1.** Project plan is revised and decided to be improved
-* **3.1.** Discussion on Frameworks, namely, node.js, django, flask, AWS
+* **3.2.** Discussion on Frameworks, namely, node.js, django, flask, AWS
 
 
 |    ID    | Who | What | Deadline |
