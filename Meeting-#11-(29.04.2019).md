@@ -2,7 +2,7 @@
 
 * This is the meeting of 'Creating an API' & 'Bilenler Bilmeyenlere Öğretsin'
 * Location: Cmpe Building B5
-* Date: 24 April 2019
+* Date: 29 April 2019
 * Time: 18:00 - 19:00
 
 ### Attendees
