@@ -66,4 +66,4 @@ should always be up-to-date.
 | **13.** | Veli | Searching Travis and Informing the group | 10.05.19, Friday Midnight |
 | **14.** | Hasan | API: Brief description of software (Wiki) | 10.05.19, Friday Midnight |
 | **15.** | Enes | API: System requirements (Wiki) | 10.05.19, Friday Midnight |
-| **16.** | Selamettin | API: User manual (Wiki)[ https://github.com/bounswe/bounswe2019group2/wiki/User-Manual] | 10.05.19, Friday Midnight |
+| **16.** | Selamettin | API: User manual (Wiki) | 10.05.19, Friday Midnight |
