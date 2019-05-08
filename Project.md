@@ -1,5 +1,5 @@
 # Welcome to our project page!
-
+![BONIBON](https://raw.githubusercontent.com/bounswe/bounswe2019group5/master/Images/logo.jpeg)
 ### * Description
 The main objective of this project is providing an environment for language learners
 and experts to collaborate in a single platform. The platform serves learning materials
@@ -90,3 +90,4 @@ References
 
 ### * [Mockups](https://github.com/bounswe/bounswe2019group5/wiki/Mockups)
 
+### * **Design Diagrams** : * [Use Case Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Use-Case-Diagram) - [Class Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Class-Diagram) - [Sequence Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/Sequence-Diagrams)
