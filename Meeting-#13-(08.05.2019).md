@@ -52,15 +52,18 @@ should always be up-to-date.
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
 | **1.** | Meltem | Recreate the project plan on [smartsheet](https://app.smartsheet.com/)| 10.05.19, Friday Midnight |
-| **2.** | ? | Writing Executive Summary |  10.05.19, Friday Midnight  |
-| **3.** | ? | Evaluation of the status of deliverables and its impact on your project plan | 10.05.19, Friday Midnight |
-| **4.** | ? | List and status of deliverables | 10.05.19, Friday Midnight |
+| **2.** | Meriç | Writing Executive Summary |  10.05.19, Friday Midnight  |
+| **3.** | Hasan, Meltem | Evaluation of the status of deliverables and its impact on your project plan | 10.05.19, Friday Midnight |
+| **4.** | Mahmut | List and status of deliverables | 10.05.19, Friday Midnight |
 | **5.** | Each member | Brief and clear summary of work done by each team member (in tabular format) | 10.05.19, Friday Midnight |
-| **6.** | ? | Evaluation of tools and processes you have used to manage your team project | 10.05.19, Friday Midnight |
-| **7.** | ? | API URL (documented) | 10.05.19, Friday Midnight |
-| **8.** | ? | Organizing wiki | 10.05.19, Friday Midnight |
-| **9.** | ? | Reviewing & improving meeting notes? | 10.05.19, Friday Midnight |
+| **6.** | Veli, Mert | Evaluation of tools and processes you have used to manage your team project | 10.05.19, Friday Midnight |
+| **7.** | Meltem, Abdullah | API: Design of product  (Wiki) | 10.05.19, Friday Midnight |
+| **8.** | Each Member | Organizing wiki | 10.05.19, Friday Midnight |
+| **9.** | Meltem | Reviewing & improving meeting notes? | 10.05.19, Friday Midnight |
 | **10.** | Each Member | Milestone 2: Individual Deliverable | 12.05.19, Sunday 23:59 |
-| **11.** | ? | ? | 10.05.19, Friday Midnight |
-| **12.** | ? | ? | 10.05.19, Friday Midnight |
-| **13.** | ? | ? | 10.05.19, Friday Midnight |
+| **11.** | Meltem | [API documentation](https://bit.ly/2BdySJY) | 10.05.19, Friday Midnight |
+| **12.** | Each Member | Adding Unit Tests | 10.05.19, Friday Midnight |
+| **13.** | Veli | Searching Travis and Informing the group | 10.05.19, Friday Midnight |
+| **14.** | Hasan | API: Brief description of software (Wiki) | 10.05.19, Friday Midnight |
+| **15.** | Enes | API: System requirements (Wiki) | 10.05.19, Friday Midnight |
+| **16.** | Selamettin | API: User manual (Wiki)[ https://github.com/bounswe/bounswe2019group2/wiki/User-Manual] | 10.05.19, Friday Midnight |
