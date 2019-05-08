@@ -35,17 +35,12 @@ should always be up-to-date.
 
 
 ## 3. Discussion
-* **3.1.**
-* **3.2.** 
-* **3.3.** 
-* **3.4.** 
-* **3.5.**
-* **3.6.**
-* **3.7.**
-* **3.8.**
-* **3.9.**
-* **3.10.**
-* **3.11.**
+* **3.1.** We agreed upon the idea that there was a problem with the communication between us. People should do the tasks before a meeting as discussed.
+* **3.2.** Mert suggested that there is nice app called "Github Desktop" to resolve conflicts.
+* **3.3.** Now there are some problems with the code which should be resolved. The whole code must be tested.
+* **3.4.** insertDatabase method gives error if the input is problematic
+* **3.5.** Hasan will write a code to generate general Wikidata class ids and update the SQL query accordingly.
+* **3.6.** Veli will investigate Travis framework.
 
 ## 4. Actions
 
