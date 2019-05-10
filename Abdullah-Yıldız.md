@@ -1,12 +1,9 @@
 ### Interests 
 
- * Artificial intelligence
- * Smart cities
+ * Machine Learning Algorithms
 
 ### Skills & Knowledge
- * C++,Java
- * Matlab,VHDL,C
-
+ * C#,c++,Python
 
 #### Contact 
 
