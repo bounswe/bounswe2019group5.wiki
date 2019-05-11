@@ -26,7 +26,7 @@
 * API Documentations (Implementation Assignment):
   * [Brief Description of Software](??)
   * [User Manual](??)
-  * [Requirements](??)
+  * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/API-REQUIREMENTS)
   * [Design Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/API-Design-Diagrams)
 
 ### 📜Meeting Notes
