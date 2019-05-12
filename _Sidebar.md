@@ -25,7 +25,7 @@
 * [Project Plan](https://github.com/bounswe/bounswe2019group5/blob/master/projectplan352/352-ProjectPlan-13May.pdf)
 * API Documentations (Implementation Assignment):
   * [Brief Description of Software](??)
-  * [User Manual](??)
+  * [User Manual](https://github.com/bounswe/bounswe2019group5/wiki/USER-MANUAL-FOR-API)
   * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/API-REQUIREMENTS)
   * [Design Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/API-Design-Diagrams)
 * [**Milestone 2 Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M2-Group5.pdf)
