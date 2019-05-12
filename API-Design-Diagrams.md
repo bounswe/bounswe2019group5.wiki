@@ -1,20 +1,6 @@
-# API Design Diagrams
+## Use Case Diagram
+![Use Case Diagram](https://github.com/bounswe/bounswe2019group5/blob/master/practice-app/design%20diagrams/API%20Use%20Case%20Diagram.png)
 
-<ul>
-<details>
-<summary>  <strong> Use Case Diagram </strong> </summary>
-*USe case diagram image urls  goes here*
-</details>
-</ul>
-<ul>
-<details>
-<summary>  <strong> Class Diagram </strong> </summary>
-*Class diagram image urls goes here*
-</details>
-</ul>
-<ul>
-<details>
-<summary>  <strong> Sequence Diagrams </strong> </summary>
-*Sequence diagram image urls goes here*
-</details>
-</ul>
+## Class Diagram
+
+## Sequence Diagrams
