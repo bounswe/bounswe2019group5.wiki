@@ -28,6 +28,7 @@
   * [User Manual](??)
   * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/API-REQUIREMENTS)
   * [Design Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/API-Design-Diagrams)
+* [**Milestone 2 Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M2-Group5.pdf)
 
 ### 📜Meeting Notes
 * [Meeting 1 (13.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(13.02.2019))
