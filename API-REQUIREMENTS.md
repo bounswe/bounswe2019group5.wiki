@@ -6,6 +6,7 @@
     * **1.1.1.1.** Users shall be able to take a vocabulary exercise.
     * **1.1.1.2 Exercise Class Selection**
         * **1.1.1.2.1.** User shall be able to select with which vocabulary class s/he do exercise.
+        * **1.1.1.2.2.** User shall be able to select the language of vocabulary test.
     * **1.1.1.3 Exercise**
         * **1.1.1.3.1.** User shall be able to see randomly selected four question with images and four different options for all of them related to selected vocabulary class.
     * **1.1.1.4 Result**
