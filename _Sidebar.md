@@ -22,7 +22,7 @@
   * [Class Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/Sequence-Diagrams)
 * [**Milestone I Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M1_Group5.pdf)
-* [Project Plan](https://github.com/bounswe/bounswe2019group5/blob/master/projectplan352.pdf)
+* [Project Plan](https://github.com/bounswe/bounswe2019group5/blob/master/projectplan352/352-ProjectPlan-13May.pdf)
 * API Documentations (Implementation Assignment):
   * [Brief Description of Software](??)
   * [User Manual](??)
