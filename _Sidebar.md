@@ -5,13 +5,16 @@
 * **[Ali Meriç Deşer](https://github.com/bounswe/bounswe2019group5/wiki/Ali-Meriç-Deşer)**
 * **[Yusuf Mert Bila](https://github.com/bounswe/bounswe2019group5/wiki/Yusuf-Mert-Bila)**
 * **[Furkan Kadıoğlu](https://github.com/bounswe/bounswe2019group5/wiki/Furkan-Kadıoğlu)**
-* **[Veli Can Ünal](https://github.com/bounswe/bounswe2019group5/wiki/Veli-Can-ÜNAL)**
 * **[Mahmut Uzunpostalcı](https://github.com/bounswe/bounswe2019group5/wiki/Mahmut-Uzunpostalcı)**
 * **[Hasan Öztürk](https://github.com/bounswe/bounswe2019group5/wiki/Hasan-Öztürk)**
-* **[Abdullah Yıldız](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Yıldız)**
 * **[Selamettin Dirik](https://github.com/bounswe/bounswe2019group5/wiki/Selamettin-Dirik)**
 * **[Meltem Suiçmez (Communicator)](https://github.com/bounswe/bounswe2019group5/wiki/Meltem-Suiçmez)**
 * **[Abdullah Enes Öncü](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Enes-ÖNCÜ)**
+* **[Kartal Kaan Bozdoğan](https://github.com/bounswe/bounswe2019group5/wiki)**
+* **[Nevzat Ersoy](https://github.com/bounswe/bounswe2019group5/wiki)**
+#### Old Members
+* **[Abdullah Yıldız](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Yıldız)**
+* **[Veli Can Ünal](https://github.com/bounswe/bounswe2019group5/wiki/Veli-Can-ÜNAL)**
 
 ### 💻 [Project](https://github.com/bounswe/bounswe2019group5/wiki/Project)
 * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements)
