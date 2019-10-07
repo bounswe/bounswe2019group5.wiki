@@ -1,0 +1,16 @@
+Here are the meeting notes of our meetings during Cmpe 352 course.
+
+* [Meeting 1 (13.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(13.02.2019))
+* [Meeting 2 (20.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%232-(20.02.2019))
+* [💼Customer Meeting 1 (22.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Customer-Meeting-Notes-22.02.2019)
+* [Meeting 3 (27.02.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%233-(27.02.2019))
+* [Meeting 4 (06.03.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%234-(06.03.2019))
+* [Meeting 5 (13.03.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%235-(13.03.2019))
+* [Meeting 6 (21.03.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%236-(21.03.2019))
+* [Meeting 7 (27.03.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%237-(27.03.2019))
+* [Meeting 8 (03.04.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%238-(03.04.2019))
+* [Meeting 9 (10.04.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%239-(10.04.2019))
+* [Meeting 10 (17.04.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-10-(17.04.2019))
+* [Meeting 11 (24.04.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%2311-(29.04.2019))
+* [Meeting 12 (04.05.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%2312-(04.05.2019))
+* [Meeting 13 (08.05.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%2313-(08.05.2019))
