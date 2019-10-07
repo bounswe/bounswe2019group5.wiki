@@ -51,8 +51,8 @@
 * - Cmpe 451
 * [Meeting 1 (25.09.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(25.09.2019))
 
-| |  | | 
-| :------: | :-: | :--: |
+| | | | 
+| :--: | :--: | :--: |
 | [Meeting 2 (Android) (02.10.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%232-(Android)-(02.10.2019)) | Meeting 2 (Frontend) | Meeting 2 (Backend) |
 
 ### 📌Research
