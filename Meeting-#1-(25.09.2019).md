@@ -36,5 +36,5 @@
 | :------: | :-: | :--: | :------: |
 | **1.** | Meltem | Add new members to github | 25.09.19, Midnight |
 | **2.** | Meltem | Ask Cihat requirements deadline | 25.09.19, Midnight |
-| **3.** | TBA | Update github wiki-home pages(new people)| 29.09.19, Midnight |
+| **3.** | Meltem | Update github wiki-home pages(new people)| 29.09.19, Midnight |
 | **4.** | All members | Implementing login and register pages| 02.10.19, Midnight |
