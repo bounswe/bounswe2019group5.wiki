@@ -10,6 +10,6 @@
 
 
 #### Contact
-- [GitHub](https://github.com/hasan-ozturk-2017400258)
+- [GitHub](https://github.com/haozturk)
 - [Linkedin](https://www.linkedin.com/in/hasan-%C3%B6zt%C3%BCrk-6bb759150/)
 - [Email](mailto:hasan.ozturk2398@hotmail.com)
