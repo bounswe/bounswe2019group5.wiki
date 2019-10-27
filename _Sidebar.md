@@ -13,8 +13,8 @@
 * **[Kartal Kaan Bozdoğan](https://github.com/bounswe/bounswe2019group5/wiki/Kartal-Kaan-Bozdo%C4%9Fan)**
 * **[Nevzat Ersoy](https://github.com/bounswe/bounswe2019group5/wiki/Nevzat-Ersoy)**
 #### Old Members
-* **[Abdullah Yıldız](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Yıldız)**
-* **[Veli Can Ünal](https://github.com/bounswe/bounswe2019group5/wiki/Veli-Can-ÜNAL)**
+* [Abdullah Yıldız](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Yıldız)
+* [Veli Can Ünal](https://github.com/bounswe/bounswe2019group5/wiki/Veli-Can-ÜNAL)
 
 ### 💻 [Project](https://github.com/bounswe/bounswe2019group5/wiki/Project)
 * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements)
