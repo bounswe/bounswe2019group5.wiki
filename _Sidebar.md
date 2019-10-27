@@ -24,14 +24,13 @@
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/Sequence-Diagrams)
-* [**Milestone I Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M1_Group5.pdf)
-* [Project Plan](https://github.com/bounswe/bounswe2019group5/blob/master/projectplan352/352-ProjectPlan-13May.pdf)
+* [**Milestone I Report (CMPE 352)**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M1_Group5.pdf)
+* [Project Plan (CMPE 352)](https://github.com/bounswe/bounswe2019group5/blob/master/projectplan352/352-ProjectPlan-13May.pdf)
 * API Documentations (Implementation Assignment):
-  * [Brief Description of Software](??)
   * [User Manual](https://github.com/bounswe/bounswe2019group5/wiki/USER-MANUAL-FOR-API)
   * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/API-REQUIREMENTS)
   * [Design Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/API-Design-Diagrams)
-* [**Milestone 2 Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M2-Group5.pdf)
+* [**Milestone 2 Report (CMPE 352)**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M2-Group5.pdf)
 
 ### 📜Meeting Notes
 * [Old (Cmpe 352) Meeting Notes](https://github.com/bounswe/bounswe2019group5/wiki/Old-(Cmpe-352)-Meeting-Notes)
