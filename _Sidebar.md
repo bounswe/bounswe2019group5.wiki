@@ -31,6 +31,7 @@
   * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/API-REQUIREMENTS)
   * [Design Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/API-Design-Diagrams)
 * [Milestone 2 Report (CMPE 352)](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M2-Group5.pdf)
+* [**Milestone I Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/Group%205%20-%20Milestone%201%20Report.pdf)
 
 ### 📜Meeting Notes
 * [Old (Cmpe 352) Meeting Notes](https://github.com/bounswe/bounswe2019group5/wiki/Old-(Cmpe-352)-Meeting-Notes)
