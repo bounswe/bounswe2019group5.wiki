@@ -1,1 +1,1 @@
-This project is operated in the context of [Cmpe 352 Fundamentals of Software Engineering](https://www.cmpe.boun.edu.tr/courses/cmpe352)
+This project is operated in the context of [Cmpe 451](https://www.cmpe.boun.edu.tr/courses/cmpe451)
