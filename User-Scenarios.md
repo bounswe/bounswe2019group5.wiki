@@ -1,15 +1,22 @@
-# Registered User
+# Android Scenario
 <img src="https://github.com/bounswe/bounswe2019group5/blob/master/Images/halil-yilmaz.JPG" height="200" width="220">
 
-## Android Persona
+## Halil Yılmaz
 
-Mert Maysallar is 28 years old man who was born in Bayburt. He doesn't have any job and he is actively searching job now. Mert graduated from Management department of Anadolu University, Eskisehir. However, he cannot find job and whenever he tries to apply a company for job, he faces with the truth of his inadequate English skills. He doesn't have enough money to go to an English course and while he was searching for English courses, he discovered our language learning platform Bonibon which operates trough voluntary manner.
+
+Halil is a high school student living in Adıyaman, Turkey. He thinks that he cannot learn English at school, thus he looks for an alternative ways to learn. Halil spends most of this time in transportation, since his home is very far away from the school and he plans to utilize this time.
 
 ## User Stories
 
-* As a user, he wants to improve his English skills on vocabulary, grammer, reading, listening and writing. He feels inadequate on writing because he makes a lot of mistakes. Other platforms don't provide a mechanism for writing reviews as he desired.
+* As a user, he registered in the Android application via register button appears on the login screen. After choosing the language he wants the move on, he solves a proficiency exam in that language. He starts with A2 Level of English.
 
-* As a user, he wants to view experts profile for comments and votes about him/her and select expert to send his essay portfolios. Moreover, he wants to chat with his expert and get detailed feedbacks from his expert with annotations.
+* After that, he return to main screen and investigates the features of the app like Change Language, Essay, Exercises, Chat and Search.
+
+* He decides to solve a random vocabulary exercise and reaches it by clicking Exercise->Vocabulary Section. An exercise appears according to his level.
+
+* He solves the exercise and, checks his results (Correct and Wrong answers)
+
+* Another day, he logs in the app and Searches for another exercise by clicking Search Icon. After writing required parameters like Tags, keywords language etc. he finds the exercise
 
 ## Acceptance Criteria
 
