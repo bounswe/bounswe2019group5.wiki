@@ -1,0 +1,30 @@
+## 🤖Android
+
+### Login Screen
+
+The first time you start the app, the login screen will meet you.
+Using the login screen, you can enter your credentials if you already are registered to the platform.
+If you have not registered to the platform before, follow the "Register here" link to the bottom of the screen.
+
+### Registration Screen
+
+If you have not registered to the platform before, you can use the registration screen to register to the platform. Simply fill the form and click on the button to the bottom of the screen.
+
+### Main Screen
+
+Once you log in to the platform, you will be met by the main screen. Using the main screen, you can access various parts of the platform.
+
+### Taking Exercises
+
+### Essay Functionality
+
+Clicking the "Essay" button on the main screen will redirect you to a list of options where you can choose to write a new essay within the app or upload an existing one. You can also click on the "My Essays" button to view a list of essays that involves you.
+
+After clicking on the "My Essays" button, you will be redirected to a page that lists the essays that have been sent by you, or essays the reviewer of which is you. You can click on any essay to view it, along with any annotations associated with it.
+
+You can also annotate the essay. To annotate a text essay, hold a part of the essay for about a second and select the part you want to annotate. To annotate an image essay, click on the "Annotate" button to the bottom of the page and select the part you want to annotate. Then, click on the "Annotate" button again. You will be asked to enter an annotation comment.
+
+
+***
+
+## Web Application
