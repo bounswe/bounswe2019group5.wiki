@@ -18,6 +18,10 @@ Once you log in to the platform, you will be met by the main screen. Using the m
 
 Clicking on the "Exercises" button on the main screen will redirect you to a list of options where you can choose the type of exercise you want to take. Choosing an exercise type will bring an exercise you have not solved. Answer all of the questions and click the "Submit" button to the bottom of the screen. You will be shown the number of correct and incorrect answers. You can also see the correct answers.
 
+### Suggesting New Exercises
+
+You can suggest exercises. Exercises you suggest are subject to the approval of the platform management. To suggest an exercise, click on the "Exercises" button on the main screen and follow the link "Suggest New Exercise" at the bottom of the list. Specify the language, type and level of the exercise and assign tags and keywords to it. Click on the "Continue" button to the bottom of the screen to write questions for the exercise.
+
 ### Essay Functionality
 
 Clicking the "Essay" button on the main screen will redirect you to a list of options where you can choose to write a new essay within the app or upload an existing one. You can also click on the "My Essays" button to view a list of essays that involves you.
@@ -29,6 +33,14 @@ You can also annotate the essay. To annotate a text essay, hold a part of the es
 ### Chat Functionality
 
 Clicking the "Chat" button on the main screen will redirect you to a screen that lists your previous conversations. You can click on a conversation to see its messages and to write a new message. You can click on the button to the bottom right of the screen to choose a user with whom you want to create a conversation.
+
+### Search Functionality
+
+You can search for exercises or users. Click on the "Search" button on the main screen and choose what you want to search for. You can search for exercises by language and tag or keyword. Note that exercise search is semantic, so you can search for "vehicle" and get results for "car". To search for a user, you can type in part of the username.
+
+### Commenting for Users
+
+You can comment and rate users to whom you have sent an essay which got accepted. Open the essay whose reviewer you want to rate, click the user icon to the top right of the screen to open the reviewer's profile page and choose a rating. A page will appear where you can write a comment about the user.
 
 ***
 
