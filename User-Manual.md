@@ -1,5 +1,4 @@
 ## 🤖Android
-
 ### Login Screen
 
 <img src="https://github.com/bounswe/bounswe2019group5/raw/master/screenshots/android/login.png" alt="login screen screenshot" width="240">
@@ -134,6 +133,7 @@ You can search users of exercises from the search bar at the top navigation. Whe
 <img src="https://github.com/bounswe/bounswe2019group5/raw/master/screenshots/web/search-user.png">
 If you choose “EXERCISE”, you will be able to filter results by choosing a language, a type and a level. You are required to select a language and it is “english” by default. However you can specify or not a type and a level. Note that exercise search is semantic, so you can search for "vehicle" and get results for "car". The results will be listed as follows:
 <img src="https://github.com/bounswe/bounswe2019group5/raw/master/screenshots/web/search-exercise.png">
+
 
 
 ### Rating & Commenting Users
