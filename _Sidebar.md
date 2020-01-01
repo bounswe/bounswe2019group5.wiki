@@ -18,9 +18,9 @@
 
 ### 💻 [Project](https://github.com/bounswe/bounswe2019group5/wiki/Project)
 * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements)
+* [**User Manual**](https://github.com/bounswe/bounswe2019group5/wiki/User-Manual)
 * [User Stories](https://github.com/bounswe/bounswe2019group5/wiki/User-Stories)
 * [Mockups](https://github.com/bounswe/bounswe2019group5/wiki/Mockups)
-* [User Manual](https://github.com/bounswe/bounswe2019group5/wiki/User-Manual)
 * Diagrams
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Class-Diagram)
