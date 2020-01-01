@@ -16,5 +16,5 @@ docker-compose up -d  --build
 
 # Database Script
 ```bash
-docker exec backend_db_1 pg_restore -d postgres -v bonibon.tar
+docker exec backend_db_1 pg_restore -d postgres -v db_dump/bonibon.tar
 ```
