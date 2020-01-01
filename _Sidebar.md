@@ -35,6 +35,7 @@
 * [Milestone 2 Report (CMPE 352)](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M2-Group5.pdf)
 * [**Milestone I Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/Group%205%20-%20Milestone%201%20Report.pdf)
 * [**Milestone II Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/CMPE%20451%20-%20Milestone%202%20Report.pdf)
+* [**Final Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/Final%20Milestone%20Report.pdf)
 
 
 ### 📜Meeting Notes
