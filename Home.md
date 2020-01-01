@@ -5,20 +5,26 @@ We are Group 5 of Boğaziçi University SWE 2019 and we are making a Language Le
 For more information about our project, check out our [project page!](https://github.com/bounswe/bounswe2019group5/wiki/Project)
 
 ***
-### 📰Project
+### 💻 [Project](https://github.com/bounswe/bounswe2019group5/wiki/Project)
 * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/Project-Requirements)
-* [Mockups](https://github.com/bounswe/bounswe2019group5/wiki/Mockups) and related [User Stories](https://github.com/bounswe/bounswe2019group5/wiki/User-Stories).
+* [**User Manual**](https://github.com/bounswe/bounswe2019group5/wiki/User-Manual)
+* [User Stories](https://github.com/bounswe/bounswe2019group5/wiki/User-Stories)
+* [Mockups](https://github.com/bounswe/bounswe2019group5/wiki/Mockups)
 * Diagrams
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group5/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/Sequence-Diagrams)
-* [Milestone I Report](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M1_Group5.pdf)
-* [Project Plan](https://github.com/bounswe/bounswe2019group5/blob/master/projectplan352/352-ProjectPlan-13May.pdf)
-* API Documentations (Implementation Assignment):
-  * [Brief Description of Software](??)
+* [Milestone I Report (CMPE 352)](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M1_Group5.pdf)
+* [Project Plan (CMPE 352)](https://github.com/bounswe/bounswe2019group5/blob/master/projectplan352/352-ProjectPlan-13May.pdf)
+* API Documentations:
+  * [Documentation](https://github.com/bounswe/bounswe2019group5/wiki/API-Documentation)
   * [User Manual](https://github.com/bounswe/bounswe2019group5/wiki/USER-MANUAL-FOR-API)
   * [Requirements](https://github.com/bounswe/bounswe2019group5/wiki/API-REQUIREMENTS)
   * [Design Diagrams](https://github.com/bounswe/bounswe2019group5/wiki/API-Design-Diagrams)
+* [Milestone 2 Report (CMPE 352)](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/M2-Group5.pdf)
+* [**Milestone I Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/Group%205%20-%20Milestone%201%20Report.pdf)
+* [**Milestone II Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/CMPE%20451%20-%20Milestone%202%20Report.pdf)
+* [**Final Report**](https://github.com/bounswe/bounswe2019group5/blob/master/deliverables/Final%20Mil
 
 ***
 ### 📣Group Members
@@ -34,6 +40,4 @@ For more information about our project, check out our [project page!](https://gi
 ### Old Members
 | [Veli Can Ünal](https://github.com/bounswe/bounswe2019group5/wiki/Veli-Can-%C3%9CNAL) | [Abdullah Yıldız](https://github.com/bounswe/bounswe2019group5/wiki/Abdullah-Y%C4%B1ld%C4%B1z) |
 
-### 📜Latest Meeting Notes
--[Meeting #1(Cmpe 451) (29.09.19)](https://github.com/bounswe/bounswe2019group5/wiki/Meeting-%231-(25.09.2019))
 ### 📞[Communication Plan](https://github.com/bounswe/bounswe2019group5/wiki/Communication-Plan)
